@@ -1,55 +1,57 @@
 {
-  "updated_at": "2026-11-30 06:45:40 +0800",
+  "updated_at": "2026-11-30 08:45:15 +0800",
   "source": "https://free.datiya.com",
   "site_enabled": false,
   "days": [],
-  "collected": 4796,
-  "alive": 198,
-  "links": 98,
+  "collected": 5130,
+  "alive": 188,
+  "links": 45,
   "link_types": {
+    "vless": 25,
+    "ss": 6,
     "vmess": 4,
-    "vless": 81,
-    "ss": 5,
     "hysteria2": 4,
-    "anytls": 4
+    "trojan": 1,
+    "anytls": 5
   },
   "probe_input": 240,
   "protocols": {
-    "http": 81,
-    "vless": 81,
-    "socks5": 15,
-    "ss": 5,
+    "http": 117,
+    "vless": 25,
+    "socks5": 22,
+    "ss": 6,
+    "anytls": 5,
     "vmess": 4,
     "hysteria2": 4,
-    "anytls": 4,
-    "hysteria": 4
+    "hysteria": 4,
+    "trojan": 1
   },
-  "unique_lines": 172,
-  "line_uniqueness": 0.869,
+  "unique_lines": 152,
+  "line_uniqueness": 0.809,
   "rank": {
     "sort_by": "veteran_then_speed",
-    "measured": 198,
-    "total": 198,
-    "median_kbps": 9605.9,
-    "best_kbps": 28800.9,
-    "worst_kbps": 358.9,
-    "veterans": 30,
+    "measured": 188,
+    "total": 188,
+    "median_kbps": 9627.8,
+    "best_kbps": 21697.7,
+    "worst_kbps": 313.9,
+    "veterans": 28,
     "veteran_days": 3.0,
     "veteran_kbps": 256.0,
-    "median_age_h": 2.0,
-    "oldest_age_h": 241.6
+    "median_age_h": 0.0,
+    "oldest_age_h": 243.6
   },
   "streak": {
-    "first": 112,
-    "repeat": 20,
-    "trusted": 66
+    "first": 113,
+    "repeat": 17,
+    "trusted": 58
   },
   "china_check": true,
-  "china_dropped": 42,
+  "china_dropped": 52,
   "whitelist": {
     "used": false,
-    "detail": "白名单已过期（254.7 小时 > 4 小时上限）；请在本机运行 local_probe.py --push",
-    "degraded": "白名单已过期（254.7 小时 > 4 小时上限）；请在本机运行 local_probe.py --push",
+    "detail": "白名单已过期（256.7 小时 > 4 小时上限）；请在本机运行 local_probe.py --push",
+    "degraded": "白名单已过期（256.7 小时 > 4 小时上限）；请在本机运行 local_probe.py --push",
     "matched": 0,
     "rejected": {
       "dead": 0,
@@ -64,44 +66,99 @@
     "min_kbps": 300.0,
     "floor_bypassed": false,
     "entries": 920,
-    "age_hours": 255.13,
+    "age_hours": 257.13,
     "probe_host": "WANG-OFFICE"
   },
   "sources": {
     "ermaozi": 348,
     "TopFreeProxy": 2548,
-    "daily_free_vpn": 401,
+    "daily_free_vpn": 729,
     "Au1rxx-06": 1436,
     "Au1rxx-07": 0,
-    "zhuhaiuk": 26,
+    "zhuhaiuk": 32,
     "zhuhaiuk-extra": 2,
     "LeilaoMi": 35
   },
   "source_health": {
-    "generated_at": "2026-11-30 06:45:40 +0800",
+    "generated_at": "2026-11-30 08:45:15 +0800",
     "rows": [
       {
         "name": "daily_free_vpn",
-        "collected": 401,
-        "own": 340,
-        "pool": 196,
-        "alive": 95,
-        "rate": 0.485,
+        "collected": 729,
+        "own": 621,
+        "pool": 376,
+        "alive": 143,
+        "rate": 0.38,
         "by_type": {
+          "anytls": {
+            "pool": 2,
+            "alive": 2,
+            "rate": 1.0
+          },
           "http": {
-            "pool": 59,
-            "alive": 44,
-            "rate": 0.746
+            "pool": 127,
+            "alive": 94,
+            "rate": 0.74
           },
           "hysteria": {
-            "pool": 2,
-            "alive": 1,
-            "rate": 0.5
+            "pool": 1,
+            "alive": 0,
+            "rate": 0.0
           },
           "hysteria2": {
-            "pool": 16,
+            "pool": 36,
             "alive": 4,
-            "rate": 0.25
+            "rate": 0.111
+          },
+          "socks5": {
+            "pool": 14,
+            "alive": 14,
+            "rate": 1.0
+          },
+          "ss": {
+            "pool": 73,
+            "alive": 4,
+            "rate": 0.055
+          },
+          "vless": {
+            "pool": 90,
+            "alive": 21,
+            "rate": 0.233
+          },
+          "vmess": {
+            "pool": 33,
+            "alive": 4,
+            "rate": 0.121
+          }
+        }
+      },
+      {
+        "name": "TopFreeProxy",
+        "collected": 2548,
+        "own": 2051,
+        "pool": 179,
+        "alive": 53,
+        "rate": 0.296,
+        "by_type": {
+          "anytls": {
+            "pool": 4,
+            "alive": 3,
+            "rate": 0.75
+          },
+          "http": {
+            "pool": 26,
+            "alive": 26,
+            "rate": 1.0
+          },
+          "hysteria": {
+            "pool": 4,
+            "alive": 4,
+            "rate": 1.0
+          },
+          "hysteria2": {
+            "pool": 11,
+            "alive": 1,
+            "rate": 0.091
           },
           "socks5": {
             "pool": 7,
@@ -110,66 +167,21 @@
           },
           "ss": {
             "pool": 52,
+            "alive": 6,
+            "rate": 0.115
+          },
+          "trojan": {
+            "pool": 1,
+            "alive": 1,
+            "rate": 1.0
+          },
+          "vless": {
+            "pool": 64,
             "alive": 5,
-            "rate": 0.096
-          },
-          "vless": {
-            "pool": 39,
-            "alive": 30,
-            "rate": 0.769
+            "rate": 0.078
           },
           "vmess": {
-            "pool": 21,
-            "alive": 4,
-            "rate": 0.19
-          }
-        }
-      },
-      {
-        "name": "TopFreeProxy",
-        "collected": 2548,
-        "own": 2062,
-        "pool": 168,
-        "alive": 88,
-        "rate": 0.524,
-        "by_type": {
-          "anytls": {
-            "pool": 4,
-            "alive": 4,
-            "rate": 1.0
-          },
-          "http": {
-            "pool": 32,
-            "alive": 30,
-            "rate": 0.938
-          },
-          "hysteria": {
-            "pool": 3,
-            "alive": 3,
-            "rate": 1.0
-          },
-          "hysteria2": {
-            "pool": 11,
-            "alive": 0,
-            "rate": 0.0
-          },
-          "socks5": {
-            "pool": 8,
-            "alive": 8,
-            "rate": 1.0
-          },
-          "ss": {
-            "pool": 45,
-            "alive": 4,
-            "rate": 0.089
-          },
-          "vless": {
-            "pool": 59,
-            "alive": 39,
-            "rate": 0.661
-          },
-          "vmess": {
-            "pool": 6,
+            "pool": 10,
             "alive": 0,
             "rate": 0.0
           }
@@ -178,30 +190,30 @@
       {
         "name": "ermaozi",
         "collected": 348,
-        "own": 0,
-        "pool": 108,
-        "alive": 54,
-        "rate": 0.5,
+        "own": 1,
+        "pool": 112,
+        "alive": 35,
+        "rate": 0.312,
         "by_type": {
           "anytls": {
+            "pool": 4,
+            "alive": 3,
+            "rate": 0.75
+          },
+          "http": {
+            "pool": 15,
+            "alive": 15,
+            "rate": 1.0
+          },
+          "hysteria": {
             "pool": 4,
             "alive": 4,
             "rate": 1.0
           },
-          "http": {
-            "pool": 18,
-            "alive": 17,
-            "rate": 0.944
-          },
-          "hysteria": {
-            "pool": 3,
-            "alive": 3,
-            "rate": 1.0
-          },
           "hysteria2": {
             "pool": 11,
-            "alive": 0,
-            "rate": 0.0
+            "alive": 1,
+            "rate": 0.091
           },
           "socks5": {
             "pool": 3,
@@ -209,17 +221,17 @@
             "rate": 1.0
           },
           "ss": {
-            "pool": 38,
-            "alive": 3,
-            "rate": 0.079
+            "pool": 42,
+            "alive": 5,
+            "rate": 0.119
           },
           "vless": {
-            "pool": 29,
-            "alive": 24,
-            "rate": 0.828
+            "pool": 30,
+            "alive": 4,
+            "rate": 0.133
           },
           "vmess": {
-            "pool": 2,
+            "pool": 3,
             "alive": 0,
             "rate": 0.0
           }
@@ -228,7 +240,7 @@
       {
         "name": "LeilaoMi",
         "collected": 35,
-        "own": 9,
+        "own": 8,
         "pool": 20,
         "alive": 14,
         "rate": 0.7,
@@ -246,57 +258,32 @@
         }
       },
       {
-        "name": "Au1rxx-06",
-        "collected": 1436,
-        "own": 785,
-        "pool": 21,
-        "alive": 14,
-        "rate": 0.667,
-        "by_type": {
-          "hysteria2": {
-            "pool": 3,
-            "alive": 0,
-            "rate": 0.0
-          },
-          "vless": {
-            "pool": 16,
-            "alive": 14,
-            "rate": 0.875
-          },
-          "vmess": {
-            "pool": 2,
-            "alive": 0,
-            "rate": 0.0
-          }
-        }
-      },
-      {
         "name": "zhuhaiuk",
-        "collected": 26,
-        "own": 16,
-        "pool": 16,
-        "alive": 12,
-        "rate": 0.75,
+        "collected": 32,
+        "own": 22,
+        "pool": 15,
+        "alive": 11,
+        "rate": 0.733,
         "by_type": {
+          "anytls": {
+            "pool": 1,
+            "alive": 1,
+            "rate": 1.0
+          },
           "http": {
-            "pool": 10,
-            "alive": 8,
-            "rate": 0.8
+            "pool": 6,
+            "alive": 3,
+            "rate": 0.5
           },
           "socks5": {
-            "pool": 2,
-            "alive": 2,
+            "pool": 6,
+            "alive": 6,
             "rate": 1.0
-          },
-          "ss": {
-            "pool": 2,
-            "alive": 0,
-            "rate": 0.0
           },
           "vless": {
             "pool": 2,
-            "alive": 2,
-            "rate": 1.0
+            "alive": 1,
+            "rate": 0.5
           }
         }
       },
@@ -316,6 +303,31 @@
         }
       },
       {
+        "name": "Au1rxx-06",
+        "collected": 1436,
+        "own": 780,
+        "pool": 25,
+        "alive": 0,
+        "rate": 0.0,
+        "by_type": {
+          "hysteria2": {
+            "pool": 2,
+            "alive": 0,
+            "rate": 0.0
+          },
+          "vless": {
+            "pool": 18,
+            "alive": 0,
+            "rate": 0.0
+          },
+          "vmess": {
+            "pool": 5,
+            "alive": 0,
+            "rate": 0.0
+          }
+        }
+      },
+      {
         "name": "Au1rxx-07",
         "collected": 0,
         "own": 0,
@@ -327,43 +339,42 @@
     ]
   },
   "regions": {
-    "美国": 37,
-    "德国": 29,
-    "荷兰": 23,
-    "法国": 13,
-    "俄罗斯": 7,
-    "罗马尼亚": 7,
-    "波兰": 5,
-    "泰国": 5,
+    "美国": 48,
+    "荷兰": 32,
+    "罗马尼亚": 18,
+    "法国": 11,
+    "德国": 7,
+    "泰国": 6,
+    "日本": 5,
+    "俄罗斯": 4,
+    "墨西哥": 4,
     "丹麦": 3,
-    "台湾": 3,
-    "墨西哥": 3,
     "意大利": 3,
-    "爱尔兰": 3,
-    "立陶宛": 3,
-    "芬兰": 3,
-    "越南": 3,
-    "印度": 2,
-    "日本": 2,
-    "香港": 2,
+    "香港": 3,
+    "爱尔兰": 2,
+    "立陶宛": 2,
+    "芬兰": 2,
+    "韩国": 2,
     "加拿大": 1,
+    "印度": 1,
     "印度尼西亚": 1,
-    "捷克": 1,
+    "台湾": 1,
+    "塞尔维亚": 1,
     "新加坡": 1,
-    "比利时": 1,
+    "波兰": 1,
     "英国": 1,
-    "韩国": 1,
-    "其他": 35
+    "越南": 1,
+    "其他": 27
   },
   "naming": {
     "enabled": true,
     "format": "地区|网速|代表性标志",
     "sample": [
-      "🇮🇪爱尔兰|~18.3MB/s|7d|speednode 0010",
-      "🇮🇪爱尔兰|~16.6MB/s|7d|speednode 0009",
-      "❓其他|~15.1MB/s|5d|26 R002-260618",
-      "❓其他|~15.1MB/s|5d|http-158.173.154.4",
-      "❓其他|~14.8MB/s|10d|http-84.17.47.148"
+      "❓其他|~15.6MB/s|9d|11 R002-260618",
+      "🇳🇱荷兰|~15.5MB/s|10d|speednode 0021",
+      "🇳🇱荷兰|~15.5MB/s|5d|speednode 0019",
+      "❓其他|~15.4MB/s|7d|http-84.17.47.149",
+      "🇳🇱荷兰|~15.4MB/s|9d|speednode 0017"
     ]
   }
 }
