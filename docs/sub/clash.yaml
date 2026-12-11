@@ -1,9 +1,9 @@
 # 由 datiya-sub 自动生成，请勿手动修改
-# 更新于 2026-12-11 20:38:56 +0800 | 可用节点 60 个（候选 3381 个，仅附加源）
-# ⚠️ 降级版（白名单已过期（532.7 小时 > 4 小时上限）；请在本机运行 local_probe.py --push）：本机白名单不可用，本轮由境外机房探测筛选——能连上、延迟达标，但网速数字仅供量级参考；本机恢复探测后自动回到实测口径
+# 更新于 2026-12-11 22:35:41 +0800 | 可用节点 57 个（候选 3381 个，仅附加源）
+# ⚠️ 降级版（白名单已过期（534.7 小时 > 4 小时上限）；请在本机运行 local_probe.py --push）：本机白名单不可用，本轮由境外机房探测筛选——能连上、延迟达标，但网速数字仅供量级参考；本机恢复探测后自动回到实测口径
 # 网速=机房估算（本机实测白名单不可用/已过期）：带 ~ 的数字仅供量级参考，不能当承诺；挑节点请以自己的实测为准
 # 存活=首次测通至今（第二个数字，如 7d/36h；带 ~ 的是按探测轮次数推算）；存活 ≥3 天且网速 ≥256KB/s 的节点整体排在最前，其余按网速降序；低于 300KB/s 或测不出速度的节点已剔除
-# 分享链接（v2ray.txt）只覆盖 25/60 个节点（vless 11、ss 10、vmess 2、hysteria2 2）；http/socks5 等明文代理没有标准链接格式，请用 Clash 订阅
+# 分享链接（v2ray.txt）只覆盖 26/57 个节点（ss 10、vless 10、vmess 2、hysteria2 2、anytls 2）；http/socks5 等明文代理没有标准链接格式，请用 Clash 订阅
 port: 7890
 socks-port: 7891
 allow-lan: false
@@ -36,15 +36,14 @@ dns:
   - 223.5.5.5
   - 119.29.29.29
 proxies:
-- name: 🇩🇰丹麦|~17.1MB/s|15d|speednode 0005
-  password: None
-  port: 9002
-  server: 158.173.154.4
+- name: 🇫🇷法国|~17.9MB/s|15d|speednode 0007
+  port: 6103
+  server: 87.98.174.157
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 🇳🇱荷兰|~14.9MB/s|17d|speednode 0019
+- name: 🇳🇱荷兰|~15.0MB/s|17d|speednode 0019
   password: None
   port: 9002
   server: 84.17.47.149
@@ -53,55 +52,15 @@ proxies:
   type: http
   udp: true
   sub_tag: K001-260618
-- cipher: aes-256-gcm
-  name: 🇮🇹意大利|~10.4MB/s|7d|5
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.90
-  type: ss
-  udp: true
-  skip-cert-verify: false
-  tls: false
-- name: 🇳🇱荷兰|~10.1MB/s|10d|speednode 0015
-  password: 'null'
+- name: 🇳🇱荷兰|~13.2MB/s|21d|speednode 0021
+  password: None
   port: 9002
   server: 84.17.47.148
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-  username: 'null'
-- name: 🇳🇱荷兰|~10.0MB/s|11d|speednode 0016
-  password: 'null'
-  port: 9002
-  server: 84.17.47.125
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-  username: 'null'
-- name: 🇳🇱荷兰|~10.0MB/s|21d|speednode 0022
-  port: 9002
-  server: 84.17.47.124
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇩🇰丹麦|~9.6MB/s|21d|speednode 0006
-  port: 9002
-  server: 158.173.154.5
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇩🇰丹麦|~9.6MB/s|21d|speednode 0004
-  port: 9002
-  server: 158.173.154.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇳🇱荷兰|~9.1MB/s|8d|speednode 0018
+- name: 🇳🇱荷兰|~12.4MB/s|8d|speednode 0018
   password: 'null'
   port: 9002
   server: 84.17.47.147
@@ -110,40 +69,71 @@ proxies:
   type: http
   udp: true
   username: 'null'
-- name: 🇳🇱荷兰|~8.8MB/s|20d|speednode 0017
+- name: 🇳🇱荷兰|~12.0MB/s|11d|speednode 0016
+  password: 'null'
   port: 9002
   server: 84.17.47.125
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 🇫🇷法国|~7.4MB/s|15d|speednode 0007
-  port: 6103
-  server: 87.98.174.157
+  username: 'null'
+- name: 🇳🇱荷兰|~11.8MB/s|21d|speednode 0022
+  port: 9002
+  server: 84.17.47.124
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇳🇱荷兰|~11.7MB/s|10d|speednode 0015
+  password: 'null'
+  port: 9002
+  server: 84.17.47.148
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+  username: 'null'
+- name: 🇩🇰丹麦|~10.8MB/s|21d|speednode 0006
+  port: 9002
+  server: 158.173.154.5
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇩🇰丹麦|~10.8MB/s|15d|speednode 0005
+  password: None
+  port: 9002
+  server: 158.173.154.4
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇳🇱荷兰|~10.7MB/s|20d|speednode 0017
+  port: 9002
+  server: 84.17.47.125
+  skip-cert-verify: true
+  tls: true
+  type: http
+  udp: true
+- name: 🇩🇰丹麦|~10.6MB/s|21d|speednode 0004
+  port: 9002
+  server: 158.173.154.1
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
 - cipher: aes-256-gcm
-  name: '🇮🇹意大利|~6.8MB/s|7d|ss-IT-1619... #2'
+  name: '🇮🇹意大利|~8.3MB/s|7d|ss-IT-1619... #7'
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
-  server: 202.50.253.63
+  server: 202.50.253.54
   type: ss
   udp: true
   skip-cert-verify: false
   tls: false
 - cipher: aes-256-gcm
-  name: 🇮🇹意大利|~6.7MB/s|11d|1
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.36
-  type: ss
-  udp: true
-  skip-cert-verify: false
-  tls: false
-- cipher: aes-256-gcm
-  name: '🇮🇹意大利|~6.7MB/s|11d|1 #2'
+  name: 🇮🇹意大利|~8.3MB/s|12d|1
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.27
@@ -153,7 +143,25 @@ proxies:
   tls: false
   sub_tag: B007-260618
 - cipher: aes-256-gcm
-  name: 🇮🇹意大利|~6.6MB/s|11d|ss-IT-1619...
+  name: '🇮🇹意大利|~7.9MB/s|7d|ss-IT-1619... #2'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.63
+  type: ss
+  udp: true
+  skip-cert-verify: false
+  tls: false
+- cipher: aes-256-gcm
+  name: 🇮🇹意大利|~7.7MB/s|12d|1
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.36
+  type: ss
+  udp: true
+  skip-cert-verify: false
+  tls: false
+- cipher: aes-256-gcm
+  name: 🇮🇹意大利|~7.4MB/s|11d|ss-IT-1619...
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.72
@@ -162,7 +170,7 @@ proxies:
   skip-cert-verify: false
   tls: false
 - cipher: aes-256-gcm
-  name: 🇮🇹意大利|~6.1MB/s|7d|4
+  name: 🇮🇹意大利|~7.0MB/s|7d|4
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.99
@@ -170,24 +178,7 @@ proxies:
   udp: true
   skip-cert-verify: false
   tls: false
-- cipher: aes-256-gcm
-  name: '🇮🇹意大利|~5.0MB/s|7d|ss-IT-1619... #7'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.54
-  type: ss
-  udp: true
-  skip-cert-verify: false
-  tls: false
-- name: 🇳🇱荷兰|~4.3MB/s|21d|speednode 0021
-  password: None
-  port: 9002
-  server: 84.17.47.148
-  skip-cert-verify: true
-  tls: true
-  type: http
-  udp: true
-- name: 🇳🇱荷兰|~3.9MB/s|12d|speednode 0020
+- name: 🇳🇱荷兰|~5.2MB/s|12d|speednode 0020
   password: None
   port: 9002
   server: 84.17.47.123
@@ -196,7 +187,16 @@ proxies:
   type: http
   udp: true
   sub_tag: K001-260618
-- name: 🇷🇴罗马尼亚|~3.6MB/s|5d|speednode 0024
+- cipher: aes-256-gcm
+  name: 🇮🇹意大利|~3.9MB/s|7d|5
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.90
+  type: ss
+  udp: true
+  skip-cert-verify: false
+  tls: false
+- name: 🇷🇴罗马尼亚|~2.0MB/s|6d|speednode 0024
   password: None
   port: 9002
   server: 193.176.84.24
@@ -204,24 +204,51 @@ proxies:
   tls: true
   type: http
   udp: true
-- alterId: 0
-  cipher: auto
-  network: tcp
-  port: 18000
-  server: 38.110.1.246
-  type: vmess
-  udp: true
-  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
-  name: 🇺🇸美国|~21.1MB/s|<1h|325
-- name: 🇺🇸美国|~15.5MB/s|<1h|17 R002-260618
-  password: Elysia20009=
-  port: 8001
-  server: disp.oxylabs.io
+- name: 🇳🇱荷兰|~16.7MB/s|1d|11 R002-260618
+  password: 'null'
+  port: 19362
+  server: 51.159.225.197
+  skip-cert-verify: true
+  sni: 51.159.225.197
   sub_tag: R002-260618
-  type: socks5
-  username: user-disp_7bfce1e5
+  tls: true
+  type: http
+  username: 'null'
   udp: true
-- name: 🇳🇱荷兰|~15.2MB/s|<1h|8 K001-260618
+- password: 'null'
+  port: 443
+  server: 51.158.243.91
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+  name: 🇳🇱荷兰|~14.4MB/s|8h|zhuhai.uk 08
+- name: 🇩🇪德国|~13.5MB/s|1h|2
+  password: 'null'
+  port: 9002
+  server: 158.173.154.1
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+  udp: true
+- password: None
+  port: 443
+  server: 51.158.243.91
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+  name: 🇳🇱荷兰|~12.9MB/s|5h|zhuhai.uk 07
+- password: 'null'
+  port: 19362
+  server: 51.159.225.197
+  skip-cert-verify: true
+  tls: true
+  type: http
+  username: 'null'
+  name: 🇳🇱荷兰|~11.9MB/s|5h|zhuhai.uk 04
+- name: 🇳🇱荷兰|~11.8MB/s|1h|8 K001-260618
   password: e4b72b531a2d10900519
   port: 443
   server: 82.196.9.7
@@ -231,23 +258,6 @@ proxies:
   type: http
   username: testuser1
   udp: true
-- password: None
-  port: 443
-  server: 51.158.243.91
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-  name: 🇳🇱荷兰|~14.9MB/s|3h|zhuhai.uk 07
-- name: 🇩🇪德国|~14.4MB/s|<1h|2
-  password: 'null'
-  port: 9002
-  server: 158.173.154.1
-  skip-cert-verify: true
-  tls: true
-  type: http
-  username: 'null'
-  udp: true
 - password: 'null'
   port: 443
   server: 89.150.35.94
@@ -256,15 +266,14 @@ proxies:
   tls: true
   type: http
   username: 'null'
-  name: 🇳🇱荷兰|~12.1MB/s|3h|zhuhai.uk 05
-- name: 🇺🇸美国|~12.1MB/s|2h|speednode 0027
-  port: 443
-  server: 172.64.69.89
-  skip-cert-verify: true
-  tls: true
+  name: 🇳🇱荷兰|~11.8MB/s|5h|zhuhai.uk 05
+- name: 🇺🇸美国|~10.0MB/s|<1h|9
+  server: 138.199.35.201
+  port: 9002
   type: http
-  udp: true
-- name: 🇩🇪德国|~11.2MB/s|<1h|ProxyPool DEU 2
+  tls: true
+  skip-cert-verify: true
+- name: 🇩🇪德国|~9.1MB/s|1h|ProxyPool DEU 2
   server: 179.254.160.10
   port: 8445
   type: vless
@@ -279,17 +288,37 @@ proxies:
     path: /EemSRXHD_7c8nGP8CzK00yKi
     mode: auto
   udp: true
-- name: 🇳🇱荷兰|~10.8MB/s|23h|11 R002-260618
-  password: 'null'
-  port: 19362
-  server: 51.159.225.197
-  skip-cert-verify: true
-  sni: 51.159.225.197
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  username: 'null'
+- cipher: aes-256-gcm
+  name: 🇮🇹意大利|~8.2MB/s|4h|3
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.18
+  type: ss
   udp: true
+  skip-cert-verify: false
+  tls: false
+  sub_tag: B007-260618
+- cipher: aes-256-gcm
+  name: 🇮🇹意大利|~7.9MB/s|4h|2
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.81
+  type: ss
+  udp: true
+  skip-cert-verify: false
+  tls: false
+- client-fingerprint: chrome
+  name: 🇳🇱荷兰|~7.5MB/s|<1h|6
+  network: xhttp
+  port: 443
+  server: 201.34.142.108
+  tls: true
+  type: vless
+  udp: true
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  xhttp-opts:
+    mode: auto
+    path: /assets/nlrelay01/
 - alterId: 0
   cipher: auto
   network: ws
@@ -303,66 +332,44 @@ proxies:
     headers:
       Host: www.bing.com
     path: /ccLS/fsldse_192.m3u8
-  name: 🇺🇸美国|~10.4MB/s|2h|399
-- cipher: aes-256-gcm
-  name: 🇮🇹意大利|~6.7MB/s|2h|3
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.18
-  type: ss
-  udp: true
-  skip-cert-verify: false
-  tls: false
-  sub_tag: B007-260618
-- cipher: aes-256-gcm
-  name: 🇮🇹意大利|~6.7MB/s|2h|2
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.81
-  type: ss
-  udp: true
-  skip-cert-verify: false
-  tls: false
-- password: 'null'
-  port: 19362
-  server: 51.159.225.197
+  name: 🇺🇸美国|~6.4MB/s|4h|399
+- port: 443
+  server: 89.124.11.9
   skip-cert-verify: true
+  sni: 89.124.11.9
   tls: true
   type: http
-  username: 'null'
-  name: 🇳🇱荷兰|~6.7MB/s|3h|zhuhai.uk 04
-- cipher: aes-256-gcm
-  name: '🇮🇹意大利|~6.6MB/s|2h|ss-IT-1619... #5'
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  port: 19999
-  server: 202.50.253.45
-  type: ss
-  udp: true
-  skip-cert-verify: false
-  tls: false
-- password: 'null'
+  name: 🇱🇹立陶宛|~5.5MB/s|8h|zhuhai.uk
+- name: ❓其他|~5.2MB/s|4h|7@oneclickvpnkeys
+  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
   port: 443
-  server: 51.158.243.91
+  server: 45.139.196.60
+  sni: cache.oneokser.com
+  tls: false
+  type: hysteria2
+- name: 🇷🇴罗马尼亚|~5.0MB/s|1h|1 P002-260618
+  password: None
+  port: 9002
+  server: 193.176.84.20
   skip-cert-verify: true
+  sub_tag: P002-260618
   tls: true
   type: http
-  username: 'null'
-  name: 🇳🇱荷兰|~6.5MB/s|6h|zhuhai.uk 08
-- password: 'null'
-  port: 443
-  server: 185.140.209.235
+  udp: true
+- name: 🇷🇴罗马尼亚|~4.6MB/s|23h|3 R002-260618
+  port: 9002
+  server: 193.176.84.24
   skip-cert-verify: true
-  sni: 185.140.209.235
+  sub_tag: R002-260618
   tls: true
   type: http
-  username: 'null'
-  name: 🇳🇱荷兰|~5.9MB/s|6h|zhuhai.uk 06
+  udp: true
 - password: wj2sNvDu
   port: 62000
   server: 45.201.36.125
   type: socks5
   username: y2stTQnf
-  name: 🇹🇭泰国|~5.5MB/s|6h|zhuhai.uk 03
+  name: 🇹🇭泰国|~4.6MB/s|8h|zhuhai.uk 03
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   port: 443
@@ -377,37 +384,31 @@ proxies:
   type: vless
   udp: true
   uuid: d5e99617-9ced-4ce6-b245-b29fbde535da
-  name: 🇨🇾塞浦路斯|~5.4MB/s|<1h|15b897
-- port: 443
-  server: 89.124.11.9
-  skip-cert-verify: true
-  sni: 89.124.11.9
+  name: 🇨🇾塞浦路斯|~4.2MB/s|1h|15b897
+- cipher: aes-256-gcm
+  name: '🇮🇹意大利|~3.9MB/s|4h|ss-IT-1619... #5'
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  port: 19999
+  server: 202.50.253.45
+  type: ss
+  udp: true
+  skip-cert-verify: false
+  tls: false
+- password: 480w0Yy4
+  port: 62000
+  server: 221.133.22.51
+  type: socks5
+  username: KUs4xRXd
+  name: 🇻🇳越南|~3.5MB/s|8h|zhuhai.uk
+- password: x
+  port: 7167
+  server: by-us-fmt-5-edge-1.bringyour.com
+  sni: by-us-fmt-5-edge-1.bringyour.com
   tls: true
   type: http
-  name: 🇱🇹立陶宛|~4.9MB/s|6h|zhuhai.uk
-- name: 🇸🇪瑞典|~4.8MB/s|<1h|2
-  server: 136.148.219.215
-  port: 443
-  type: vless
-  uuid: d15522ca-4673-47a8-8b05-fdbb00cc2ab1
-  tls: true
-  packet-encoding: xudp
-  flow: xtls-rprx-vision
-  reality-opts:
-    public-key: W_Gh2SipeptUT6nDrxghHTWJRx4Je0A0VWEa3GZZmDc
-  servername: samtalsrum.mooo.com
-  client-fingerprint: firefox
-  network: tcp
-  udp: true
-- name: 🇷🇴罗马尼亚|~4.5MB/s|21h|3 R002-260618
-  port: 9002
-  server: 193.176.84.24
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇨🇾塞浦路斯|~4.3MB/s|9h|2
+  username: 06H2VK1M24UEOEIK4IDHB9M81L8F4FO9BF0ALSHG28D1P0GJRV5UI7FBHO
+  name: 🇰🇷韩国|~3.3MB/s|13h|zhuhai.uk
+- name: 🇨🇾塞浦路斯|~2.9MB/s|11h|2
   server: 185.177.73.146
   port: 443
   type: vless
@@ -421,65 +422,7 @@ proxies:
   client-fingerprint: chrome
   network: tcp
   udp: true
-- client-fingerprint: edge
-  grpc-opts:
-    grpc-service-name: 99f2107b03f8
-  network: grpc
-  port: 443
-  reality-opts:
-    public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
-    short-id: bd8f712209a9c283
-  server: 153.56.230.6
-  servername: 0592efg.us8.h1clayd.click
-  skip-cert-verify: false
-  sni: 0592efg.us8.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  name: 🇩🇪德国|~4.3MB/s|2h|2d6b74
-- name: ❓其他|~4.1MB/s|2h|7@oneclickvpnkeys
-  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  port: 443
-  server: 45.139.196.60
-  sni: cache.oneokser.com
-  tls: false
-  type: hysteria2
-- password: 480w0Yy4
-  port: 62000
-  server: 221.133.22.51
-  type: socks5
-  username: KUs4xRXd
-  name: 🇻🇳越南|~3.9MB/s|6h|zhuhai.uk
-- password: x
-  port: 7167
-  server: by-us-fmt-5-edge-1.bringyour.com
-  tls: true
-  type: http
-  username: 06H2VK1M24UEOEIK4IDHB9M81L8F4FO9BF0ALSHG28D1P0GJRV5UI7FBHO
-  name: 🇰🇷韩国|~3.7MB/s|6h|zhuhai.uk 02
-- password: wJEDdr08
-  port: 42000
-  server: 102.129.139.97
-  type: socks5
-  username: 6ymFhLgB
-  name: 🇹🇭泰国|~3.7MB/s|6h|zhuhai.uk
-- port: 443
-  server: 154.26.139.14
-  skip-cert-verify: true
-  tls: true
-  type: http
-  name: 🇸🇬新加坡|~3.4MB/s|6h|zhuhai.uk
-- name: 🇷🇴罗马尼亚|~3.2MB/s|<1h|1 P002-260618
-  password: None
-  port: 9002
-  server: 193.176.84.20
-  skip-cert-verify: true
-  sub_tag: P002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇺🇸美国|~2.1MB/s|7h|13
+- name: 🇺🇸美国|~2.2MB/s|9h|13
   server: 38.6.222.131
   port: 11008
   type: hysteria
@@ -493,41 +436,33 @@ proxies:
   alpn:
   - h3
   udp: true
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: 🇺🇸美国|~2.2MB/s|4h|2
+  network: http
+  port: 52080
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
 - password: x
   port: 7167
   server: by-us-fmt-5-edge-1.bringyour.com
-  sni: by-us-fmt-5-edge-1.bringyour.com
   tls: true
   type: http
   username: 06H2VK1M24UEOEIK4IDHB9M81L8F4FO9BF0ALSHG28D1P0GJRV5UI7FBHO
-  name: 🇰🇷韩国|~2.1MB/s|11h|zhuhai.uk
-- alpn:
-  - h3
-  auth-str: dongtaiwang.com
-  auth_str: dongtaiwang.com
-  down: 55
-  port: 11008
-  protocol: udp
-  server: 38.6.222.132
-  skip-cert-verify: true
-  sni: bing.com
-  type: hysteria
-  udp: true
-  up: 11
-  name: 🇺🇸美国|~2.0MB/s|21h|11
-- name: 🇺🇸美国|~1.9MB/s|<1h|4
-  server: 3.134.185.6
-  port: 32728
-  type: vless
-  uuid: 08846206-e7c7-4c28-a464-df4b489c0167
-  tls: false
-  encryption: mlkem768x25519plus.native.0rtt.VzNAxQ9bhJLjyLquATLBmNijHUNbd90zaMbGAddJk18
-  network: ws
-  ws-opts:
-    path: /ws
-  udp: true
+  name: 🇰🇷韩国|~2.0MB/s|8h|zhuhai.uk 02
 - auth: 41edb44c8e
-  name: 🇷🇺俄罗斯|~1.6MB/s|2h|2
+  name: 🇷🇺俄罗斯|~1.4MB/s|4h|2
   password: 41edb44c8e
   port: 11592
   server: 103.88.243.142
@@ -535,77 +470,88 @@ proxies:
   sni: srv-17e124.21freedom.net
   tls: false
   type: hysteria2
+- name: 🇸🇪瑞典|~1.3MB/s|1h|2
+  server: 136.148.219.215
+  port: 443
+  type: vless
+  uuid: d15522ca-4673-47a8-8b05-fdbb00cc2ab1
+  tls: true
+  packet-encoding: xudp
+  flow: xtls-rprx-vision
+  reality-opts:
+    public-key: W_Gh2SipeptUT6nDrxghHTWJRx4Je0A0VWEa3GZZmDc
+  servername: samtalsrum.mooo.com
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+- client-fingerprint: chrome
+  name: 🇳🇱荷兰|~1.2MB/s|<1h|4
+  network: xhttp
+  port: 443
+  server: ru-nltw1.wemakecode.ru
+  servername: ru-nltw1.wemakecode.ru
+  tls: true
+  type: vless
+  udp: true
+  uuid: 8b068a65-22c3-47bc-9adf-177cb7b96b8d
+  xhttp-opts:
+    host: ru-nltw1.wemakecode.ru
+    mode: auto
+    path: /api/v2/nl-xhttp/
+  skip-cert-verify: false
+  tfo: false
+- client-fingerprint: chrome
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: 27275890f08a
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
+    short-id: 28b99a1914c6d218
+  server: a67a39g.us12.safetunn.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  name: 🇺🇸美国|~1.0MB/s|4h|20
+- client-fingerprint: firefox
+  grpc-opts:
+    grpc-service-name: 27275890f08a
+  network: grpc
+  port: 443
+  reality-opts:
+    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
+    short-id: 28b99a1914c6d218
+  server: 196.196.148.234
+  servername: a67a39g.us12.safetunn.shop
+  skip-cert-verify: false
+  sni: a67a39g.us12.safetunn.shop
+  tls: true
+  type: vless
+  udp: true
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  name: ❓其他|~533KB/s|<1h|塞舌尔
+  encryption: none
+  sub_tag: F003-260618
+  xudp: true
+  packet-encoding: xudp
 - client-fingerprint: firefox
   flow: xtls-rprx-vision
   port: 443
   reality-opts:
-    public-key: W_Gh2SipeptUT6nDrxghHTWJRx4Je0A0VWEa3GZZmDc
-  server: 136.148.219.215
-  servername: samtalsrum.mooo.com
-  tls: true
-  type: vless
-  udp: true
-  uuid: d15522ca-4673-47a8-8b05-fdbb00cc2ab1
-  name: 🇸🇪瑞典|~1.5MB/s|<1h|25
+    public-key: 7rABrs8l4TeQlyUefECf3FZ4nj4qoTIM8lsgKQ6UpjI
+    short-id: 0fce982486ad9e62
+  server: 196.196.148.234
+  servername: 8cc3e3t.us12.safetunn.shop
   skip-cert-verify: false
-  sni: samtalsrum.mooo.com
-- password: 1pB7HV6u
-  port: 42000
-  server: 151.246.109.86
-  type: socks5
-  username: AJ3d9gJw
-  name: 🇹🇭泰国|~1.5MB/s|6h|zhuhai.uk 02
-- client-fingerprint: randomized
-  name: 🇫🇷法国|~1.4MB/s|<1h|5 M003-260806
-  network: ws
-  port: 443
-  server: 154.92.9.65
-  sub_tag: M003-260806
+  sni: 8cc3e3t.us12.safetunn.shop
   tls: true
   type: vless
   udp: true
-  uuid: c7790e5a-dbc3-4b05-8d4b-7745aef4c067
-  ws-opts:
-    headers:
-      Host: xy1011.sf001.de5.net
-      User-Agent: Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/54.0.2840.99 Safari/537.36
-    path: /
-    early-data-header-name: Sec-WebSocket-Protocol
-    max-early-data: 2560
-  xudp: true
-  packet-encoding: xudp
-  servername: xy1011.sf001.de5.net
-- alpn:
-  - h2
-  client-fingerprint: chrome
-  network: xhttp
-  port: 443
-  server: s1.fu-2.ccwu.cc
-  servername: s1.fu-2.ccwu.cc
-  tls: true
-  type: vless
-  udp: true
-  uuid: 6822f33c-55b0-41b1-8f96-644869942882
-  xhttp-opts:
-    host: s1.fu-2.ccwu.cc
-    mode: auto
-    path: /ipoAYNPrIqf132Dj6oj9Ti
-  name: 🇺🇸美国|~750KB/s|<1h|9
-- client-fingerprint: chrome
-  port: 443
-  reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-    short-id: 3c32e1d148f1b29c
-  server: 196.242.10.27
-  servername: 8d3887t.nl25.h1clayd.shop
-  skip-cert-verify: false
-  sni: 8d3887t.nl25.h1clayd.shop
-  tls: true
-  type: vless
-  udp: true
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  name: ❓其他|~437KB/s|<1h|塞舌尔
-- name: 🇩🇪德国|~418KB/s|<1h|ProxyPool DEU 3
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  name: ❓其他|~393KB/s|<1h|塞舌尔
+- name: 🇩🇪德国|~385KB/s|1h|ProxyPool DEU 3
   server: 179.254.166.3
   port: 443
   type: vless
@@ -618,6 +564,38 @@ proxies:
     grpc-mode: gun
     grpc-service-name: /grpc.reflection.v1alpha.ServerReflection/ServerReflectionInfo/
   udp: true
+- password: 'null'
+  port: 443
+  server: 185.140.209.235
+  skip-cert-verify: true
+  sni: 185.140.209.235
+  tls: true
+  type: http
+  username: 'null'
+  name: 🇳🇱荷兰|~381KB/s|8h|zhuhai.uk 06
+- name: 🇹🇼台湾|~342KB/s|21h|3 @ripaojiedian
+  password: 2902c46c8493
+  port: 443
+  server: er8u54dh.df6h451rh.xin
+  skip-cert-verify: true
+  sni: px.ads.linkedin.com
+  type: anytls
+  udp: true
+- client-fingerprint: chrome
+  name: 🇭🇰香港|~319KB/s|1d|2 @ripaojiedian
+  password: 2902c46c8493
+  port: 443
+  server: ibsdsf.df6h451rh.xin
+  skip-cert-verify: true
+  sni: docs.microsoft.com
+  type: anytls
+  udp: true
+- port: 443
+  server: 154.26.139.14
+  skip-cert-verify: true
+  tls: true
+  type: http
+  name: 🇸🇬新加坡|~314KB/s|8h|zhuhai.uk
 proxy-groups:
 - name: 🚀 节点选择
   type: select
@@ -627,68 +605,64 @@ proxy-groups:
   - DIRECT
   - 🌐 荷兰
   - 🌐 意大利
-  - 🌐 美国
   - 🌐 其他
-  - 🇩🇰丹麦|~17.1MB/s|15d|speednode 0005
-  - 🇳🇱荷兰|~14.9MB/s|17d|speednode 0019
-  - 🇮🇹意大利|~10.4MB/s|7d|5
-  - 🇳🇱荷兰|~10.1MB/s|10d|speednode 0015
-  - 🇳🇱荷兰|~10.0MB/s|11d|speednode 0016
-  - 🇳🇱荷兰|~10.0MB/s|21d|speednode 0022
-  - 🇩🇰丹麦|~9.6MB/s|21d|speednode 0006
-  - 🇩🇰丹麦|~9.6MB/s|21d|speednode 0004
-  - 🇳🇱荷兰|~9.1MB/s|8d|speednode 0018
-  - 🇳🇱荷兰|~8.8MB/s|20d|speednode 0017
-  - 🇫🇷法国|~7.4MB/s|15d|speednode 0007
-  - '🇮🇹意大利|~6.8MB/s|7d|ss-IT-1619... #2'
-  - 🇮🇹意大利|~6.7MB/s|11d|1
-  - '🇮🇹意大利|~6.7MB/s|11d|1 #2'
-  - 🇮🇹意大利|~6.6MB/s|11d|ss-IT-1619...
-  - 🇮🇹意大利|~6.1MB/s|7d|4
-  - '🇮🇹意大利|~5.0MB/s|7d|ss-IT-1619... #7'
-  - 🇳🇱荷兰|~4.3MB/s|21d|speednode 0021
-  - 🇳🇱荷兰|~3.9MB/s|12d|speednode 0020
-  - 🇷🇴罗马尼亚|~3.6MB/s|5d|speednode 0024
-  - 🇺🇸美国|~21.1MB/s|<1h|325
-  - 🇺🇸美国|~15.5MB/s|<1h|17 R002-260618
-  - 🇳🇱荷兰|~15.2MB/s|<1h|8 K001-260618
-  - 🇳🇱荷兰|~14.9MB/s|3h|zhuhai.uk 07
-  - 🇩🇪德国|~14.4MB/s|<1h|2
-  - 🇳🇱荷兰|~12.1MB/s|3h|zhuhai.uk 05
-  - 🇺🇸美国|~12.1MB/s|2h|speednode 0027
-  - 🇩🇪德国|~11.2MB/s|<1h|ProxyPool DEU 2
-  - 🇳🇱荷兰|~10.8MB/s|23h|11 R002-260618
-  - 🇺🇸美国|~10.4MB/s|2h|399
-  - 🇮🇹意大利|~6.7MB/s|2h|3
-  - 🇮🇹意大利|~6.7MB/s|2h|2
-  - 🇳🇱荷兰|~6.7MB/s|3h|zhuhai.uk 04
-  - '🇮🇹意大利|~6.6MB/s|2h|ss-IT-1619... #5'
-  - 🇳🇱荷兰|~6.5MB/s|6h|zhuhai.uk 08
-  - 🇳🇱荷兰|~5.9MB/s|6h|zhuhai.uk 06
-  - 🇹🇭泰国|~5.5MB/s|6h|zhuhai.uk 03
-  - 🇨🇾塞浦路斯|~5.4MB/s|<1h|15b897
-  - 🇱🇹立陶宛|~4.9MB/s|6h|zhuhai.uk
-  - 🇸🇪瑞典|~4.8MB/s|<1h|2
-  - 🇷🇴罗马尼亚|~4.5MB/s|21h|3 R002-260618
-  - 🇨🇾塞浦路斯|~4.3MB/s|9h|2
-  - 🇩🇪德国|~4.3MB/s|2h|2d6b74
-  - ❓其他|~4.1MB/s|2h|7@oneclickvpnkeys
-  - 🇻🇳越南|~3.9MB/s|6h|zhuhai.uk
-  - 🇰🇷韩国|~3.7MB/s|6h|zhuhai.uk 02
-  - 🇹🇭泰国|~3.7MB/s|6h|zhuhai.uk
-  - 🇸🇬新加坡|~3.4MB/s|6h|zhuhai.uk
-  - 🇷🇴罗马尼亚|~3.2MB/s|<1h|1 P002-260618
-  - 🇺🇸美国|~2.1MB/s|7h|13
-  - 🇰🇷韩国|~2.1MB/s|11h|zhuhai.uk
-  - 🇺🇸美国|~2.0MB/s|21h|11
-  - 🇺🇸美国|~1.9MB/s|<1h|4
-  - 🇷🇺俄罗斯|~1.6MB/s|2h|2
-  - 🇸🇪瑞典|~1.5MB/s|<1h|25
-  - 🇹🇭泰国|~1.5MB/s|6h|zhuhai.uk 02
-  - 🇫🇷法国|~1.4MB/s|<1h|5 M003-260806
-  - 🇺🇸美国|~750KB/s|<1h|9
-  - ❓其他|~437KB/s|<1h|塞舌尔
-  - 🇩🇪德国|~418KB/s|<1h|ProxyPool DEU 3
+  - 🇫🇷法国|~17.9MB/s|15d|speednode 0007
+  - 🇳🇱荷兰|~15.0MB/s|17d|speednode 0019
+  - 🇳🇱荷兰|~13.2MB/s|21d|speednode 0021
+  - 🇳🇱荷兰|~12.4MB/s|8d|speednode 0018
+  - 🇳🇱荷兰|~12.0MB/s|11d|speednode 0016
+  - 🇳🇱荷兰|~11.8MB/s|21d|speednode 0022
+  - 🇳🇱荷兰|~11.7MB/s|10d|speednode 0015
+  - 🇩🇰丹麦|~10.8MB/s|21d|speednode 0006
+  - 🇩🇰丹麦|~10.8MB/s|15d|speednode 0005
+  - 🇳🇱荷兰|~10.7MB/s|20d|speednode 0017
+  - 🇩🇰丹麦|~10.6MB/s|21d|speednode 0004
+  - '🇮🇹意大利|~8.3MB/s|7d|ss-IT-1619... #7'
+  - 🇮🇹意大利|~8.3MB/s|12d|1
+  - '🇮🇹意大利|~7.9MB/s|7d|ss-IT-1619... #2'
+  - 🇮🇹意大利|~7.7MB/s|12d|1
+  - 🇮🇹意大利|~7.4MB/s|11d|ss-IT-1619...
+  - 🇮🇹意大利|~7.0MB/s|7d|4
+  - 🇳🇱荷兰|~5.2MB/s|12d|speednode 0020
+  - 🇮🇹意大利|~3.9MB/s|7d|5
+  - 🇷🇴罗马尼亚|~2.0MB/s|6d|speednode 0024
+  - 🇳🇱荷兰|~16.7MB/s|1d|11 R002-260618
+  - 🇳🇱荷兰|~14.4MB/s|8h|zhuhai.uk 08
+  - 🇩🇪德国|~13.5MB/s|1h|2
+  - 🇳🇱荷兰|~12.9MB/s|5h|zhuhai.uk 07
+  - 🇳🇱荷兰|~11.9MB/s|5h|zhuhai.uk 04
+  - 🇳🇱荷兰|~11.8MB/s|1h|8 K001-260618
+  - 🇳🇱荷兰|~11.8MB/s|5h|zhuhai.uk 05
+  - 🇺🇸美国|~10.0MB/s|<1h|9
+  - 🇩🇪德国|~9.1MB/s|1h|ProxyPool DEU 2
+  - 🇮🇹意大利|~8.2MB/s|4h|3
+  - 🇮🇹意大利|~7.9MB/s|4h|2
+  - 🇳🇱荷兰|~7.5MB/s|<1h|6
+  - 🇺🇸美国|~6.4MB/s|4h|399
+  - 🇱🇹立陶宛|~5.5MB/s|8h|zhuhai.uk
+  - ❓其他|~5.2MB/s|4h|7@oneclickvpnkeys
+  - 🇷🇴罗马尼亚|~5.0MB/s|1h|1 P002-260618
+  - 🇷🇴罗马尼亚|~4.6MB/s|23h|3 R002-260618
+  - 🇹🇭泰国|~4.6MB/s|8h|zhuhai.uk 03
+  - 🇨🇾塞浦路斯|~4.2MB/s|1h|15b897
+  - '🇮🇹意大利|~3.9MB/s|4h|ss-IT-1619... #5'
+  - 🇻🇳越南|~3.5MB/s|8h|zhuhai.uk
+  - 🇰🇷韩国|~3.3MB/s|13h|zhuhai.uk
+  - 🇨🇾塞浦路斯|~2.9MB/s|11h|2
+  - 🇺🇸美国|~2.2MB/s|9h|13
+  - 🇺🇸美国|~2.2MB/s|4h|2
+  - 🇰🇷韩国|~2.0MB/s|8h|zhuhai.uk 02
+  - 🇷🇺俄罗斯|~1.4MB/s|4h|2
+  - 🇸🇪瑞典|~1.3MB/s|1h|2
+  - 🇳🇱荷兰|~1.2MB/s|<1h|4
+  - 🇺🇸美国|~1.0MB/s|4h|20
+  - ❓其他|~533KB/s|<1h|塞舌尔
+  - ❓其他|~393KB/s|<1h|塞舌尔
+  - 🇩🇪德国|~385KB/s|1h|ProxyPool DEU 3
+  - 🇳🇱荷兰|~381KB/s|8h|zhuhai.uk 06
+  - 🇹🇼台湾|~342KB/s|21h|3 @ripaojiedian
+  - 🇭🇰香港|~319KB/s|1d|2 @ripaojiedian
+  - 🇸🇬新加坡|~314KB/s|8h|zhuhai.uk
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -697,30 +671,30 @@ proxy-groups:
   timeout: 8000
   lazy: true
   proxies:
-  - 🇩🇰丹麦|~17.1MB/s|15d|speednode 0005
-  - 🇳🇱荷兰|~14.9MB/s|17d|speednode 0019
-  - 🇮🇹意大利|~10.4MB/s|7d|5
-  - 🇳🇱荷兰|~10.1MB/s|10d|speednode 0015
-  - 🇳🇱荷兰|~10.0MB/s|11d|speednode 0016
-  - 🇳🇱荷兰|~10.0MB/s|21d|speednode 0022
-  - 🇩🇰丹麦|~9.6MB/s|21d|speednode 0006
-  - 🇩🇰丹麦|~9.6MB/s|21d|speednode 0004
-  - 🇳🇱荷兰|~9.1MB/s|8d|speednode 0018
-  - 🇳🇱荷兰|~8.8MB/s|20d|speednode 0017
-  - 🇫🇷法国|~7.4MB/s|15d|speednode 0007
-  - '🇮🇹意大利|~6.8MB/s|7d|ss-IT-1619... #2'
-  - 🇮🇹意大利|~6.7MB/s|11d|1
-  - '🇮🇹意大利|~6.7MB/s|11d|1 #2'
-  - 🇮🇹意大利|~6.6MB/s|11d|ss-IT-1619...
-  - 🇮🇹意大利|~6.1MB/s|7d|4
-  - '🇮🇹意大利|~5.0MB/s|7d|ss-IT-1619... #7'
-  - 🇳🇱荷兰|~4.3MB/s|21d|speednode 0021
-  - 🇳🇱荷兰|~3.9MB/s|12d|speednode 0020
-  - 🇷🇴罗马尼亚|~3.6MB/s|5d|speednode 0024
-  - 🇺🇸美国|~21.1MB/s|<1h|325
-  - 🇺🇸美国|~15.5MB/s|<1h|17 R002-260618
-  - 🇳🇱荷兰|~15.2MB/s|<1h|8 K001-260618
-  - 🇳🇱荷兰|~14.9MB/s|3h|zhuhai.uk 07
+  - 🇫🇷法国|~17.9MB/s|15d|speednode 0007
+  - 🇳🇱荷兰|~15.0MB/s|17d|speednode 0019
+  - 🇳🇱荷兰|~13.2MB/s|21d|speednode 0021
+  - 🇳🇱荷兰|~12.4MB/s|8d|speednode 0018
+  - 🇳🇱荷兰|~12.0MB/s|11d|speednode 0016
+  - 🇳🇱荷兰|~11.8MB/s|21d|speednode 0022
+  - 🇳🇱荷兰|~11.7MB/s|10d|speednode 0015
+  - 🇩🇰丹麦|~10.8MB/s|21d|speednode 0006
+  - 🇩🇰丹麦|~10.8MB/s|15d|speednode 0005
+  - 🇳🇱荷兰|~10.7MB/s|20d|speednode 0017
+  - 🇩🇰丹麦|~10.6MB/s|21d|speednode 0004
+  - '🇮🇹意大利|~8.3MB/s|7d|ss-IT-1619... #7'
+  - 🇮🇹意大利|~8.3MB/s|12d|1
+  - '🇮🇹意大利|~7.9MB/s|7d|ss-IT-1619... #2'
+  - 🇮🇹意大利|~7.7MB/s|12d|1
+  - 🇮🇹意大利|~7.4MB/s|11d|ss-IT-1619...
+  - 🇮🇹意大利|~7.0MB/s|7d|4
+  - 🇳🇱荷兰|~5.2MB/s|12d|speednode 0020
+  - 🇮🇹意大利|~3.9MB/s|7d|5
+  - 🇷🇴罗马尼亚|~2.0MB/s|6d|speednode 0024
+  - 🇳🇱荷兰|~16.7MB/s|1d|11 R002-260618
+  - 🇳🇱荷兰|~14.4MB/s|8h|zhuhai.uk 08
+  - 🇩🇪德国|~13.5MB/s|1h|2
+  - 🇳🇱荷兰|~12.9MB/s|5h|zhuhai.uk 07
 - name: ⚡ 负载均衡
   type: load-balance
   strategy: consistent-hashing
@@ -729,30 +703,30 @@ proxy-groups:
   lazy: true
   timeout: 8000
   proxies:
-  - 🇩🇰丹麦|~17.1MB/s|15d|speednode 0005
-  - 🇳🇱荷兰|~14.9MB/s|17d|speednode 0019
-  - 🇮🇹意大利|~10.4MB/s|7d|5
-  - 🇳🇱荷兰|~10.1MB/s|10d|speednode 0015
-  - 🇳🇱荷兰|~10.0MB/s|11d|speednode 0016
-  - 🇳🇱荷兰|~10.0MB/s|21d|speednode 0022
-  - 🇩🇰丹麦|~9.6MB/s|21d|speednode 0006
-  - 🇩🇰丹麦|~9.6MB/s|21d|speednode 0004
-  - 🇳🇱荷兰|~9.1MB/s|8d|speednode 0018
-  - 🇳🇱荷兰|~8.8MB/s|20d|speednode 0017
-  - 🇫🇷法国|~7.4MB/s|15d|speednode 0007
-  - '🇮🇹意大利|~6.8MB/s|7d|ss-IT-1619... #2'
-  - 🇮🇹意大利|~6.7MB/s|11d|1
-  - '🇮🇹意大利|~6.7MB/s|11d|1 #2'
-  - 🇮🇹意大利|~6.6MB/s|11d|ss-IT-1619...
-  - 🇮🇹意大利|~6.1MB/s|7d|4
-  - '🇮🇹意大利|~5.0MB/s|7d|ss-IT-1619... #7'
-  - 🇳🇱荷兰|~4.3MB/s|21d|speednode 0021
-  - 🇳🇱荷兰|~3.9MB/s|12d|speednode 0020
-  - 🇷🇴罗马尼亚|~3.6MB/s|5d|speednode 0024
-  - 🇺🇸美国|~21.1MB/s|<1h|325
-  - 🇺🇸美国|~15.5MB/s|<1h|17 R002-260618
-  - 🇳🇱荷兰|~15.2MB/s|<1h|8 K001-260618
-  - 🇳🇱荷兰|~14.9MB/s|3h|zhuhai.uk 07
+  - 🇫🇷法国|~17.9MB/s|15d|speednode 0007
+  - 🇳🇱荷兰|~15.0MB/s|17d|speednode 0019
+  - 🇳🇱荷兰|~13.2MB/s|21d|speednode 0021
+  - 🇳🇱荷兰|~12.4MB/s|8d|speednode 0018
+  - 🇳🇱荷兰|~12.0MB/s|11d|speednode 0016
+  - 🇳🇱荷兰|~11.8MB/s|21d|speednode 0022
+  - 🇳🇱荷兰|~11.7MB/s|10d|speednode 0015
+  - 🇩🇰丹麦|~10.8MB/s|21d|speednode 0006
+  - 🇩🇰丹麦|~10.8MB/s|15d|speednode 0005
+  - 🇳🇱荷兰|~10.7MB/s|20d|speednode 0017
+  - 🇩🇰丹麦|~10.6MB/s|21d|speednode 0004
+  - '🇮🇹意大利|~8.3MB/s|7d|ss-IT-1619... #7'
+  - 🇮🇹意大利|~8.3MB/s|12d|1
+  - '🇮🇹意大利|~7.9MB/s|7d|ss-IT-1619... #2'
+  - 🇮🇹意大利|~7.7MB/s|12d|1
+  - 🇮🇹意大利|~7.4MB/s|11d|ss-IT-1619...
+  - 🇮🇹意大利|~7.0MB/s|7d|4
+  - 🇳🇱荷兰|~5.2MB/s|12d|speednode 0020
+  - 🇮🇹意大利|~3.9MB/s|7d|5
+  - 🇷🇴罗马尼亚|~2.0MB/s|6d|speednode 0024
+  - 🇳🇱荷兰|~16.7MB/s|1d|11 R002-260618
+  - 🇳🇱荷兰|~14.4MB/s|8h|zhuhai.uk 08
+  - 🇩🇪德国|~13.5MB/s|1h|2
+  - 🇳🇱荷兰|~12.9MB/s|5h|zhuhai.uk 07
 - name: 🌐 荷兰
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -761,21 +735,23 @@ proxy-groups:
   timeout: 8000
   lazy: true
   proxies:
-  - 🇳🇱荷兰|~14.9MB/s|17d|speednode 0019
-  - 🇳🇱荷兰|~10.1MB/s|10d|speednode 0015
-  - 🇳🇱荷兰|~10.0MB/s|11d|speednode 0016
-  - 🇳🇱荷兰|~10.0MB/s|21d|speednode 0022
-  - 🇳🇱荷兰|~9.1MB/s|8d|speednode 0018
-  - 🇳🇱荷兰|~8.8MB/s|20d|speednode 0017
-  - 🇳🇱荷兰|~4.3MB/s|21d|speednode 0021
-  - 🇳🇱荷兰|~3.9MB/s|12d|speednode 0020
-  - 🇳🇱荷兰|~15.2MB/s|<1h|8 K001-260618
-  - 🇳🇱荷兰|~14.9MB/s|3h|zhuhai.uk 07
-  - 🇳🇱荷兰|~12.1MB/s|3h|zhuhai.uk 05
-  - 🇳🇱荷兰|~10.8MB/s|23h|11 R002-260618
-  - 🇳🇱荷兰|~6.7MB/s|3h|zhuhai.uk 04
-  - 🇳🇱荷兰|~6.5MB/s|6h|zhuhai.uk 08
-  - 🇳🇱荷兰|~5.9MB/s|6h|zhuhai.uk 06
+  - 🇳🇱荷兰|~15.0MB/s|17d|speednode 0019
+  - 🇳🇱荷兰|~13.2MB/s|21d|speednode 0021
+  - 🇳🇱荷兰|~12.4MB/s|8d|speednode 0018
+  - 🇳🇱荷兰|~12.0MB/s|11d|speednode 0016
+  - 🇳🇱荷兰|~11.8MB/s|21d|speednode 0022
+  - 🇳🇱荷兰|~11.7MB/s|10d|speednode 0015
+  - 🇳🇱荷兰|~10.7MB/s|20d|speednode 0017
+  - 🇳🇱荷兰|~5.2MB/s|12d|speednode 0020
+  - 🇳🇱荷兰|~16.7MB/s|1d|11 R002-260618
+  - 🇳🇱荷兰|~14.4MB/s|8h|zhuhai.uk 08
+  - 🇳🇱荷兰|~12.9MB/s|5h|zhuhai.uk 07
+  - 🇳🇱荷兰|~11.9MB/s|5h|zhuhai.uk 04
+  - 🇳🇱荷兰|~11.8MB/s|1h|8 K001-260618
+  - 🇳🇱荷兰|~11.8MB/s|5h|zhuhai.uk 05
+  - 🇳🇱荷兰|~7.5MB/s|<1h|6
+  - 🇳🇱荷兰|~1.2MB/s|<1h|4
+  - 🇳🇱荷兰|~381KB/s|8h|zhuhai.uk 06
 - name: 🌐 意大利
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -784,32 +760,16 @@ proxy-groups:
   timeout: 8000
   lazy: true
   proxies:
-  - 🇮🇹意大利|~10.4MB/s|7d|5
-  - '🇮🇹意大利|~6.8MB/s|7d|ss-IT-1619... #2'
-  - 🇮🇹意大利|~6.7MB/s|11d|1
-  - '🇮🇹意大利|~6.7MB/s|11d|1 #2'
-  - 🇮🇹意大利|~6.6MB/s|11d|ss-IT-1619...
-  - 🇮🇹意大利|~6.1MB/s|7d|4
-  - '🇮🇹意大利|~5.0MB/s|7d|ss-IT-1619... #7'
-  - 🇮🇹意大利|~6.7MB/s|2h|3
-  - 🇮🇹意大利|~6.7MB/s|2h|2
-  - '🇮🇹意大利|~6.6MB/s|2h|ss-IT-1619... #5'
-- name: 🌐 美国
-  type: url-test
-  url: http://www.gstatic.com/generate_204
-  interval: 600
-  tolerance: 50
-  timeout: 8000
-  lazy: true
-  proxies:
-  - 🇺🇸美国|~21.1MB/s|<1h|325
-  - 🇺🇸美国|~15.5MB/s|<1h|17 R002-260618
-  - 🇺🇸美国|~12.1MB/s|2h|speednode 0027
-  - 🇺🇸美国|~10.4MB/s|2h|399
-  - 🇺🇸美国|~2.1MB/s|7h|13
-  - 🇺🇸美国|~2.0MB/s|21h|11
-  - 🇺🇸美国|~1.9MB/s|<1h|4
-  - 🇺🇸美国|~750KB/s|<1h|9
+  - '🇮🇹意大利|~8.3MB/s|7d|ss-IT-1619... #7'
+  - 🇮🇹意大利|~8.3MB/s|12d|1
+  - '🇮🇹意大利|~7.9MB/s|7d|ss-IT-1619... #2'
+  - 🇮🇹意大利|~7.7MB/s|12d|1
+  - 🇮🇹意大利|~7.4MB/s|11d|ss-IT-1619...
+  - 🇮🇹意大利|~7.0MB/s|7d|4
+  - 🇮🇹意大利|~3.9MB/s|7d|5
+  - 🇮🇹意大利|~8.2MB/s|4h|3
+  - 🇮🇹意大利|~7.9MB/s|4h|2
+  - '🇮🇹意大利|~3.9MB/s|4h|ss-IT-1619... #5'
 - name: 🌐 其他
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -818,33 +778,36 @@ proxy-groups:
   timeout: 8000
   lazy: true
   proxies:
-  - ❓其他|~4.1MB/s|2h|7@oneclickvpnkeys
-  - ❓其他|~437KB/s|<1h|塞舌尔
-  - 🇩🇰丹麦|~17.1MB/s|15d|speednode 0005
-  - 🇩🇰丹麦|~9.6MB/s|21d|speednode 0006
-  - 🇩🇰丹麦|~9.6MB/s|21d|speednode 0004
-  - 🇫🇷法国|~7.4MB/s|15d|speednode 0007
-  - 🇫🇷法国|~1.4MB/s|<1h|5 M003-260806
-  - 🇷🇴罗马尼亚|~3.6MB/s|5d|speednode 0024
-  - 🇷🇴罗马尼亚|~4.5MB/s|21h|3 R002-260618
-  - 🇷🇴罗马尼亚|~3.2MB/s|<1h|1 P002-260618
-  - 🇩🇪德国|~14.4MB/s|<1h|2
-  - 🇩🇪德国|~11.2MB/s|<1h|ProxyPool DEU 2
-  - 🇩🇪德国|~4.3MB/s|2h|2d6b74
-  - 🇩🇪德国|~418KB/s|<1h|ProxyPool DEU 3
-  - 🇹🇭泰国|~5.5MB/s|6h|zhuhai.uk 03
-  - 🇹🇭泰国|~3.7MB/s|6h|zhuhai.uk
-  - 🇹🇭泰国|~1.5MB/s|6h|zhuhai.uk 02
-  - 🇨🇾塞浦路斯|~5.4MB/s|<1h|15b897
-  - 🇨🇾塞浦路斯|~4.3MB/s|9h|2
-  - 🇱🇹立陶宛|~4.9MB/s|6h|zhuhai.uk
-  - 🇸🇪瑞典|~4.8MB/s|<1h|2
-  - 🇸🇪瑞典|~1.5MB/s|<1h|25
-  - 🇻🇳越南|~3.9MB/s|6h|zhuhai.uk
-  - 🇰🇷韩国|~3.7MB/s|6h|zhuhai.uk 02
-  - 🇰🇷韩国|~2.1MB/s|11h|zhuhai.uk
-  - 🇸🇬新加坡|~3.4MB/s|6h|zhuhai.uk
-  - 🇷🇺俄罗斯|~1.6MB/s|2h|2
+  - ❓其他|~5.2MB/s|4h|7@oneclickvpnkeys
+  - ❓其他|~533KB/s|<1h|塞舌尔
+  - ❓其他|~393KB/s|<1h|塞舌尔
+  - 🇫🇷法国|~17.9MB/s|15d|speednode 0007
+  - 🇩🇰丹麦|~10.8MB/s|21d|speednode 0006
+  - 🇩🇰丹麦|~10.8MB/s|15d|speednode 0005
+  - 🇩🇰丹麦|~10.6MB/s|21d|speednode 0004
+  - 🇷🇴罗马尼亚|~2.0MB/s|6d|speednode 0024
+  - 🇷🇴罗马尼亚|~5.0MB/s|1h|1 P002-260618
+  - 🇷🇴罗马尼亚|~4.6MB/s|23h|3 R002-260618
+  - 🇩🇪德国|~13.5MB/s|1h|2
+  - 🇩🇪德国|~9.1MB/s|1h|ProxyPool DEU 2
+  - 🇩🇪德国|~385KB/s|1h|ProxyPool DEU 3
+  - 🇺🇸美国|~10.0MB/s|<1h|9
+  - 🇺🇸美国|~6.4MB/s|4h|399
+  - 🇺🇸美国|~2.2MB/s|9h|13
+  - 🇺🇸美国|~2.2MB/s|4h|2
+  - 🇺🇸美国|~1.0MB/s|4h|20
+  - 🇱🇹立陶宛|~5.5MB/s|8h|zhuhai.uk
+  - 🇹🇭泰国|~4.6MB/s|8h|zhuhai.uk 03
+  - 🇨🇾塞浦路斯|~4.2MB/s|1h|15b897
+  - 🇨🇾塞浦路斯|~2.9MB/s|11h|2
+  - 🇻🇳越南|~3.5MB/s|8h|zhuhai.uk
+  - 🇰🇷韩国|~3.3MB/s|13h|zhuhai.uk
+  - 🇰🇷韩国|~2.0MB/s|8h|zhuhai.uk 02
+  - 🇷🇺俄罗斯|~1.4MB/s|4h|2
+  - 🇸🇪瑞典|~1.3MB/s|1h|2
+  - 🇹🇼台湾|~342KB/s|21h|3 @ripaojiedian
+  - 🇭🇰香港|~319KB/s|1d|2 @ripaojiedian
+  - 🇸🇬新加坡|~314KB/s|8h|zhuhai.uk
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
