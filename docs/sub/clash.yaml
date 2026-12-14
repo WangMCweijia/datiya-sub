@@ -1,9 +1,9 @@
 # 由 datiya-sub 自动生成，请勿手动修改
-# 更新于 2026-12-14 08:23:44 +0800 | 可用节点 220 个（候选 7251 个，仅附加源）
-# ⚠️ 降级版（白名单已过期（592.7 小时 > 4 小时上限）；请在本机运行 local_probe.py --push）：本机白名单不可用，本轮由境外机房探测筛选——能连上、延迟达标，但网速数字仅供量级参考；本机恢复探测后自动回到实测口径
+# 更新于 2026-12-14 10:24:06 +0800 | 可用节点 217 个（候选 7524 个，仅附加源）
+# ⚠️ 降级版（白名单已过期（594.7 小时 > 4 小时上限）；请在本机运行 local_probe.py --push）：本机白名单不可用，本轮由境外机房探测筛选——能连上、延迟达标，但网速数字仅供量级参考；本机恢复探测后自动回到实测口径
 # 网速=机房估算（本机实测白名单不可用/已过期）：带 ~ 的数字仅供量级参考，不能当承诺；挑节点请以自己的实测为准
 # 存活=首次测通至今（第二个数字，如 7d/36h；带 ~ 的是按探测轮次数推算）；存活 ≥3 天且网速 ≥256KB/s 的节点整体排在最前，其余按网速降序；低于 300KB/s 或测不出速度的节点已剔除
-# 分享链接（v2ray.txt）只覆盖 37/220 个节点（vless 18、ss 10、anytls 5、vmess 3、trojan 1）；http/socks5 等明文代理没有标准链接格式，请用 Clash 订阅
+# 分享链接（v2ray.txt）只覆盖 34/217 个节点（vless 17、ss 10、anytls 3、vmess 3、trojan 1）；http/socks5 等明文代理没有标准链接格式，请用 Clash 订阅
 port: 7890
 socks-port: 7891
 allow-lan: false
@@ -346,24 +346,25 @@ proxies:
   udp: true
   sub_tag: A001-260618
   username: 0324fbc29561
-- client-fingerprint: edge
-  grpc-opts:
-    grpc-service-name: 99f2107b03f8
-  name: 🇺🇸美国|--|2d|142 R002-260618
-  network: grpc
+- name: 🇺🇸美国|--|2d|21
+  server: 153.56.230.6
   port: 443
+  type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  tls: true
   reality-opts:
     public-key: cO3wYHISTeorXcM8ffaDCDdqZ-olBQL-GyZqb-W7rTk
     short-id: bd8f712209a9c283
-  server: 153.56.230.6
+  servername: 0592efg.us8.h1clayd.click
+  client-fingerprint: edge
+  network: grpc
+  grpc-opts:
+    grpc-mode: gun
+    grpc-service-name: 99f2107b03f8
+  udp: true
   skip-cert-verify: false
   sub_tag: R002-260618
-  tls: true
-  type: vless
-  udp: true
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   x-toolall-mihomo: true
-  servername: 0592efg.us8.h1clayd.click
   encryption: none
   xudp: true
   packet-encoding: xudp
@@ -495,13 +496,13 @@ proxies:
   type: vless
   udp: true
   uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-- name: 🇭🇰香港|--|1d|ProxyPool HKG
-  server: 56481.df6h451rh.xin
+- password: 2902c46c8493
   port: 443
-  type: anytls
-  password: 2902c46c8493
-  sni: images.ctfassets.net
+  server: 56481.df6h451rh.xin
   skip-cert-verify: true
+  sni: images.ctfassets.net
+  type: anytls
+  name: 🇭🇰香港|--|1d|ProxyPool HKG
 - client-fingerprint: chrome
   flow: xtls-rprx-vision
   name: 🇳🇱荷兰|--|1d|67 A004-260618
@@ -528,19 +529,35 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇱🇹立陶宛|--|1d|df0013
-  server: bdc5a0t.lt3.h1clayd.click
+- name: 🇪🇪爱沙尼亚|--|1d|c9e2ae
+  server: 153.56.229.81
   port: 443
   type: vless
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  uuid: 63752397-93b6-4508-960e-d02af372e220
   tls: true
+  packet-encoding: xudp
+  reality-opts:
+    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
+    short-id: e8295d03424ff37a
+  servername: 4d4f0et.ee5.safetunn.shop
+  client-fingerprint: firefox
+  network: tcp
+  udp: true
+  sub_tag: M003-260806
+  xudp: true
+- client-fingerprint: chrome
+  network: tcp
+  port: 443
   reality-opts:
     public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
     short-id: 0b7a02ad3ef5b4e3
+  server: bdc5a0t.lt3.h1clayd.click
   servername: bdc5a0t.lt3.h1clayd.click
-  client-fingerprint: chrome
-  network: tcp
+  tls: true
+  type: vless
   udp: true
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  name: 🇱🇹立陶宛|--|1d|df0013
   encryption: none
   sub_tag: B004-260618
   xudp: true
@@ -562,36 +579,7 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: bdc5a0t.lt4.h1clayd.click
-- client-fingerprint: firefox
-  name: 🇪🇪爱沙尼亚|--|1d|25 M003-260806
-  network: tcp
-  port: 443
-  reality-opts:
-    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
-    short-id: e8295d03424ff37a
-  server: 153.56.229.81
-  sub_tag: M003-260806
-  tls: true
-  type: vless
-  udp: true
-  uuid: 63752397-93b6-4508-960e-d02af372e220
-  xudp: true
-  packet-encoding: xudp
-  servername: 4d4f0et.ee5.safetunn.shop
-- client-fingerprint: firefox
-  name: ❓其他|--|1d|vless-2123048673
-  network: raw
-  port: 443
-  reality-opts:
-    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
-    short-id: 0b7a02ad3ef5b4e3
-  server: bdc5a0t.lt3.h1clayd.click
-  servername: bdc5a0t.lt3.h1clayd.click
-  tls: true
-  type: vless
-  udp: true
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-- name: 🇱🇹立陶宛|--|1d|2
+- name: 🇱🇹立陶宛|--|1d|e6ae5d
   server: 45.15.179.54
   port: 443
   type: vless
@@ -601,7 +589,7 @@ proxies:
     public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
     short-id: 0b7a02ad3ef5b4e3
   servername: bdc5a0t.lt4.h1clayd.click
-  client-fingerprint: chrome
+  client-fingerprint: firefox
   network: tcp
   udp: true
   encryption: none
@@ -615,10 +603,10 @@ proxies:
   server: 87.84.49.206
   type: socks5
   username: ks878449260d
-  name: 🇹🇭泰国|--|17h|zhuhai.uk
+  name: 🇹🇭泰国|--|19h|zhuhai.uk
   sub_tag: R002-260618
   udp: true
-- name: 🇮🇩印度尼西亚|--|23h|2 K001-260618
+- name: 🇮🇩印度尼西亚|--|1d|2 K001-260618
   password: RRWtX6XP
   port: 62000
   server: 203.84.138.59
@@ -627,7 +615,7 @@ proxies:
   type: socks5
   username: 9tcjLp2W
   udp: true
-- name: 🇳🇱荷兰|--|23h|16 R002-260618
+- name: 🇳🇱荷兰|--|1d|16 R002-260618
   password: 'null'
   port: 19362
   server: 51.159.225.197
@@ -638,7 +626,7 @@ proxies:
   type: http
   username: 'null'
   udp: true
-- name: 🇳🇱荷兰|--|23h|34 R002-260618
+- name: 🇳🇱荷兰|--|1d|34 R002-260618
   port: 9002
   server: 84.17.47.150
   skip-cert-verify: true
@@ -647,7 +635,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇷🇴罗马尼亚|--|23h|17 R002-260618
+- name: 🇷🇴罗马尼亚|--|1d|17 R002-260618
   password: ''
   port: 9002
   server: 193.176.84.27
@@ -658,7 +646,7 @@ proxies:
   udp: true
   username: ''
   x-toolall-mihomo: true
-- name: 🇳🇱荷兰|--|23h|81 R002-260618
+- name: 🇳🇱荷兰|--|1d|81 R002-260618
   password: 'null'
   port: 9002
   server: 84.17.47.147
@@ -669,7 +657,7 @@ proxies:
   type: http
   username: 'null'
   udp: true
-- name: 🇷🇴罗马尼亚|--|23h|25 R002-260618
+- name: 🇷🇴罗马尼亚|--|1d|25 R002-260618
   password: 'null'
   port: 9002
   server: 193.176.84.23
@@ -684,38 +672,38 @@ proxies:
   server: 221.133.22.51
   type: socks5
   username: KUs4xRXd
-  name: 🇻🇳越南|--|17h|zhuhai.uk
+  name: 🇻🇳越南|--|19h|zhuhai.uk
 - port: 9002
   server: 158.173.154.3
   skip-cert-verify: true
   tls: true
   type: http
-  name: 🇩🇪德国|--|17h|zhuhai.uk
+  name: 🇩🇪德国|--|19h|zhuhai.uk
 - port: 443
   server: 89.150.35.94
   skip-cert-verify: true
   tls: true
   type: http
-  name: 🇳🇱荷兰|--|17h|zhuhai.uk
+  name: 🇳🇱荷兰|--|19h|zhuhai.uk
 - port: 443
   server: 154.26.139.27
   skip-cert-verify: true
   tls: true
   type: http
-  name: 🇸🇬新加坡|--|17h|zhuhai.uk 02
+  name: 🇸🇬新加坡|--|19h|zhuhai.uk 02
 - port: 443
   server: 154.26.138.236
   skip-cert-verify: true
   tls: true
   type: http
-  name: 🇸🇬新加坡|--|17h|zhuhai.uk
+  name: 🇸🇬新加坡|--|19h|zhuhai.uk
 - port: 443
   server: 35.233.232.48
   skip-cert-verify: true
   sni: 35.233.232.48
   tls: true
   type: http
-  name: 🇺🇸美国|--|17h|zhuhai.uk 17
+  name: 🇺🇸美国|--|19h|zhuhai.uk 17
 - network: ws
   port: 80
   server: aisplay.ais.co.th
@@ -727,11 +715,11 @@ proxies:
     headers:
       Host: d18hybc8il36ui.cloudfront.net
     path: /zaya
-  name: 🇺🇸美国|--|17h|018
+  name: 🇺🇸美国|--|19h|018
   sub_tag: A004-260618
   xudp: true
   packet-encoding: xudp
-- name: 🇹🇭泰国|--|23h|4 A004-260618
+- name: 🇹🇭泰国|--|1d|4 A004-260618
   network: ws
   port: 80
   server: aisplay.ais.co.th
@@ -747,7 +735,7 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: aisplay.ais.co.th
-- name: 🇹🇭泰国|--|23h|6 A004-260618
+- name: 🇹🇭泰国|--|1d|6 A004-260618
   network: ws
   port: 80
   server: 13.227.65.121
@@ -765,7 +753,7 @@ proxies:
   servername: d18hybc8il36ui.cloudfront.net
 - client-fingerprint: firefox
   encryption: none
-  name: ❓其他|--|23h|32 M003-260806
+  name: ❓其他|--|1d|32 M003-260806
   network: xhttp
   port: 443
   server: 185.138.90.76
@@ -780,7 +768,7 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: pl1.efv.me
-- name: 🇹🇭泰国|--|15h|8 B007-260618
+- name: 🇹🇭泰国|--|17h|8 B007-260618
   password: VAwyJQX0iKMJiyCw5UVK9wGH
   port: 42000
   server: 103.14.164.30
@@ -789,7 +777,7 @@ proxies:
   type: socks5
   username: route164JIa2CBPxfy
   udp: true
-- name: 🇹🇭泰国|--|15h|10 K001-260618
+- name: 🇹🇭泰国|--|17h|10 K001-260618
   password: wj2sNvDu
   port: 62000
   server: 45.201.39.74
@@ -798,7 +786,7 @@ proxies:
   type: socks5
   username: y2stTQnf
   udp: true
-- name: 🇹🇭泰国|--|15h|11 K001-260618
+- name: 🇹🇭泰国|--|17h|11 K001-260618
   password: 1pB7HV6u
   port: 42000
   server: 151.246.109.86
@@ -807,7 +795,7 @@ proxies:
   type: socks5
   username: AJ3d9gJw
   udp: true
-- name: 🇳🇱荷兰|--|15h|10 R002-260618
+- name: 🇳🇱荷兰|--|17h|10 R002-260618
   port: 443
   server: 51.158.243.91
   skip-cert-verify: true
@@ -815,7 +803,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇷🇴罗马尼亚|--|15h|3 R002-260618
+- name: 🇷🇴罗马尼亚|--|17h|3 R002-260618
   password: ''
   port: 9002
   server: 193.176.84.26
@@ -826,7 +814,7 @@ proxies:
   udp: true
   username: ''
   x-toolall-mihomo: true
-- name: 🇳🇱荷兰|--|15h|94 R002-260618
+- name: 🇳🇱荷兰|--|17h|94 R002-260618
   password: e4b72b531a2d10900519
   port: 443
   server: 82.196.9.7
@@ -843,7 +831,7 @@ proxies:
   tls: true
   type: http
   username: brd-customer-hl_9221adb1-zone-isp_proxy1-ip-158.46.209.96
-  name: 🇺🇸美国|--|15h|zhuhai.uk 03
+  name: 🇺🇸美国|--|17h|zhuhai.uk 03
 - password: None
   port: 9002
   server: 138.199.35.216
@@ -851,22 +839,22 @@ proxies:
   tls: true
   type: http
   username: 'null'
-  name: 🇺🇸美国|--|17h|zhuhai.uk 06
+  name: 🇺🇸美国|--|19h|zhuhai.uk 06
 - port: 9002
   server: 138.199.35.215
   skip-cert-verify: true
   sni: 138.199.35.215
   tls: true
   type: http
-  name: 🇺🇸美国|--|17h|zhuhai.uk 08
+  name: 🇺🇸美国|--|19h|zhuhai.uk 08
 - port: 443
   server: 137.175.22.88
   skip-cert-verify: true
   sni: 137.175.22.88
   tls: true
   type: http
-  name: 🇺🇸美国|--|15h|zhuhai.uk 21
-- name: 🇹🇭泰国|--|15h|7 A004-260618
+  name: 🇺🇸美国|--|17h|zhuhai.uk 21
+- name: 🇹🇭泰国|--|17h|7 A004-260618
   network: ws
   port: 80
   server: aisplay.ais.co.th
@@ -882,7 +870,7 @@ proxies:
   xudp: true
   packet-encoding: xudp
   servername: aisplay.ais.co.th
-- name: 🇺🇸美国|--|23h|292 R002-260618
+- name: 🇺🇸美国|--|1d|292 R002-260618
   password: test123
   port: 1080
   server: 104.168.249.36
@@ -890,7 +878,7 @@ proxies:
   type: socks5
   username: test123
   udp: true
-- name: 🇬🇧英国|--|13h|speednode 0008
+- name: 🇬🇧英国|--|15h|speednode 0008
   port: 443
   server: 212.102.63.31
   skip-cert-verify: true
@@ -898,7 +886,7 @@ proxies:
   type: http
   udp: true
   sub_tag: K001-260618
-- name: 🇺🇸美国|--|13h|speednode 0027
+- name: 🇺🇸美国|--|15h|speednode 0027
   port: 443
   server: 172.64.69.89
   skip-cert-verify: true
@@ -906,7 +894,7 @@ proxies:
   type: http
   udp: true
   sub_tag: K001-260618
-- name: 🇩🇪德国|--|13h|2
+- name: 🇩🇪德国|--|15h|2
   port: 443
   server: 172.64.68.89
   skip-cert-verify: true
@@ -914,7 +902,7 @@ proxies:
   type: http
   sub_tag: K001-260618
   udp: true
-- name: 🇨🇭瑞士|--|13h|2 K001-260618
+- name: 🇨🇭瑞士|--|15h|2 K001-260618
   port: 9443
   server: 149.88.27.33
   skip-cert-verify: true
@@ -923,7 +911,7 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇧🇦波黑|--|13h|1 P002-260618
+- name: 🇧🇦波黑|--|15h|1 P002-260618
   password: None
   port: 9443
   server: 185.164.35.16
@@ -933,7 +921,7 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇧🇪比利时|--|13h|speednode 0001
+- name: 🇧🇪比利时|--|15h|speednode 0001
   port: 443
   server: 146.70.123.98
   skip-cert-verify: true
@@ -941,7 +929,7 @@ proxies:
   type: http
   udp: true
   sub_tag: K001-260618
-- name: 🇩🇪德国|--|13h|speednode 0003
+- name: 🇩🇪德国|--|15h|speednode 0003
   password: None
   port: 443
   server: 149.36.50.1
@@ -950,7 +938,7 @@ proxies:
   type: http
   udp: true
   sub_tag: K001-260618
-- name: 🇳🇱荷兰|--|13h|speednode 0014
+- name: 🇳🇱荷兰|--|15h|speednode 0014
   port: 443
   server: 149.36.51.129
   skip-cert-verify: true
@@ -958,7 +946,7 @@ proxies:
   type: http
   udp: true
   sub_tag: K001-260618
-- name: 🇬🇷希腊|--|13h|2 R002-260618
+- name: 🇬🇷希腊|--|15h|2 R002-260618
   password: ''
   port: 443
   server: 149.22.85.78
@@ -969,7 +957,7 @@ proxies:
   udp: true
   username: ''
   x-toolall-mihomo: true
-- name: 🇺🇸美国|--|13h|83 R002-260618
+- name: 🇺🇸美国|--|15h|83 R002-260618
   port: 9002
   server: 138.199.35.206
   skip-cert-verify: true
@@ -977,7 +965,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇧🇷巴西|--|13h|speednode 0002
+- name: 🇧🇷巴西|--|15h|speednode 0002
   password: None
   port: 9443
   server: 152.233.16.174
@@ -985,14 +973,14 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇮🇪爱尔兰|--|13h|speednode 0009
+- name: 🇮🇪爱尔兰|--|15h|speednode 0009
   port: 443
   server: 34.249.214.108
   skip-cert-verify: true
   tls: true
   type: http
   udp: true
-- name: 🇮🇪爱尔兰|--|13h|speednode 0010
+- name: 🇮🇪爱尔兰|--|15h|speednode 0010
   port: 443
   server: 18.200.158.139
   skip-cert-verify: true
@@ -1004,19 +992,19 @@ proxies:
   skip-cert-verify: true
   tls: true
   type: http
-  name: 🇭🇰香港|--|13h|zhuhai.uk 02
+  name: 🇭🇰香港|--|15h|zhuhai.uk 02
 - port: 9443
   server: 149.102.227.91
   skip-cert-verify: true
   tls: true
   type: http
-  name: 🇺🇸美国|--|13h|zhuhai.uk 02
+  name: 🇺🇸美国|--|15h|zhuhai.uk 02
 - port: 443
   server: 38.28.185.247
   skip-cert-verify: true
   tls: true
   type: http
-  name: 🇺🇸美国|--|13h|zhuhai.uk 04
+  name: 🇺🇸美国|--|15h|zhuhai.uk 04
 - password: 'null'
   port: 9002
   server: 138.199.35.195
@@ -1024,21 +1012,21 @@ proxies:
   tls: true
   type: http
   username: 'null'
-  name: 🇺🇸美国|--|13h|zhuhai.uk 09
+  name: 🇺🇸美国|--|15h|zhuhai.uk 09
 - port: 9002
   server: 138.199.35.196
   skip-cert-verify: true
   sni: 138.199.35.196
   tls: true
   type: http
-  name: 🇺🇸美国|--|13h|zhuhai.uk 10
+  name: 🇺🇸美国|--|15h|zhuhai.uk 10
 - port: 443
   server: 38.28.185.224
   skip-cert-verify: true
   sni: 38.28.185.224
   tls: true
   type: http
-  name: 🇺🇸美国|--|13h|zhuhai.uk 11
+  name: 🇺🇸美国|--|15h|zhuhai.uk 11
 - password: 'null'
   port: 9002
   server: 138.199.35.217
@@ -1047,7 +1035,7 @@ proxies:
   tls: true
   type: http
   username: 'null'
-  name: 🇺🇸美国|--|13h|zhuhai.uk 14
+  name: 🇺🇸美国|--|15h|zhuhai.uk 14
 - password: 'null'
   port: 9002
   server: 138.199.35.195
@@ -1056,7 +1044,7 @@ proxies:
   tls: true
   type: http
   username: 'null'
-  name: 🇺🇸美国|--|13h|zhuhai.uk 15
+  name: 🇺🇸美国|--|15h|zhuhai.uk 15
 - password: 'null'
   port: 9002
   server: 138.199.35.216
@@ -1064,7 +1052,7 @@ proxies:
   tls: true
   type: http
   username: 'null'
-  name: 🇺🇸美国|--|13h|zhuhai.uk
+  name: 🇺🇸美国|--|15h|zhuhai.uk
 - alpn:
   - ''
   alterId: 0
@@ -1076,7 +1064,7 @@ proxies:
     method: GET
     path:
     - /x
-  name: 🇺🇸美国|--|13h|23
+  name: 🇺🇸美国|--|15h|23
   network: http
   port: 52080
   server: 172.245.106.236
@@ -1089,7 +1077,7 @@ proxies:
   xudp: true
   packet-encoding: xudp
 - client-fingerprint: chrome
-  name: 🇭🇰香港|--|21h|2 @ripaojiedian
+  name: 🇭🇰香港|--|23h|2 @ripaojiedian
   password: 2902c46c8493
   port: 443
   server: ibsdsf.df6h451rh.xin
@@ -1103,17 +1091,8 @@ proxies:
   sni: fan.240104.xyz
   tls: true
   type: http
-  name: 🇭🇰香港|--|11h|zhuhai.uk
-- client-fingerprint: chrome
-  name: 🇹🇼台湾|--|13h|TWN 2
-  password: 0324fbc29561
-  port: 443
-  server: a54ge.df6h451rh.xin
-  skip-cert-verify: true
-  sni: docs.microsoft.com
-  type: anytls
-  udp: true
-- name: 🇲🇽墨西哥|--|9h|1 K001-260618
+  name: 🇭🇰香港|--|13h|zhuhai.uk
+- name: 🇲🇽墨西哥|--|11h|1 K001-260618
   password: VvUAFi2E
   port: 62000
   server: 72.57.228.30
@@ -1122,7 +1101,7 @@ proxies:
   type: socks5
   username: UBXich0K
   udp: true
-- name: 🇺🇸美国|--|15h|31 K001-260618
+- name: 🇺🇸美国|--|17h|31 K001-260618
   password: tta09q3b
   port: 62000
   server: 23.230.200.136
@@ -1131,7 +1110,7 @@ proxies:
   type: socks5
   username: uqywawrz
   udp: true
-- name: 🇹🇭泰国|--|9h|1 K001-260618
+- name: 🇹🇭泰国|--|11h|1 K001-260618
   password: VAwyJQX0iKMJiyCw5UVK9wGH
   port: 42000
   server: 103.14.164.202
@@ -1140,7 +1119,7 @@ proxies:
   type: socks5
   username: route164JIa2CBPxfy
   udp: true
-- name: 🇹🇭泰国|--|9h|2 K001-260618
+- name: 🇹🇭泰国|--|11h|2 K001-260618
   password: YlRoWvE0dL_cUqS94wPeKnA4
   port: 62000
   server: 87.84.49.245
@@ -1149,7 +1128,7 @@ proxies:
   type: socks5
   username: ks878449260d
   udp: true
-- name: 🇸🇬新加坡|--|9h|8 K001-260618
+- name: 🇸🇬新加坡|--|11h|8 K001-260618
   password: c0a34a
   port: 62000
   server: 66.80.2.252
@@ -1158,7 +1137,7 @@ proxies:
   type: socks5
   username: usereb7d
   udp: true
-- name: 🇲🇽墨西哥|--|9h|2 R002-260618
+- name: 🇲🇽墨西哥|--|11h|2 R002-260618
   password: DJy1T0dt
   port: 42000
   server: 144.225.47.82
@@ -1166,7 +1145,7 @@ proxies:
   type: socks5
   username: Tek2x6av
   udp: true
-- name: 🇲🇽墨西哥|--|9h|3 K001-260618
+- name: 🇲🇽墨西哥|--|11h|3 K001-260618
   password: VvUAFi2E
   port: 62000
   server: 72.57.228.87
@@ -1175,7 +1154,7 @@ proxies:
   type: socks5
   username: UBXich0K
   udp: true
-- name: 🇮🇩印度尼西亚|--|9h|1 K001-260618
+- name: 🇮🇩印度尼西亚|--|11h|1 K001-260618
   password: APJ7RmY9
   port: 62000
   server: 202.155.99.212
@@ -1184,7 +1163,7 @@ proxies:
   type: socks5
   username: gebHTLF6
   udp: true
-- name: 🇲🇽墨西哥|--|9h|4 K001-260618
+- name: 🇲🇽墨西哥|--|11h|4 K001-260618
   password: DJy1T0dt
   port: 42000
   server: 144.225.47.8
@@ -1193,7 +1172,7 @@ proxies:
   type: socks5
   username: Tek2x6av
   udp: true
-- name: 🇲🇽墨西哥|--|9h|5 K001-260618
+- name: 🇲🇽墨西哥|--|11h|5 K001-260618
   password: sZnD8GTz
   port: 42000
   server: 144.225.47.106
@@ -1202,7 +1181,7 @@ proxies:
   type: socks5
   username: DJy1T0dt
   udp: true
-- name: ❓其他|--|9h|31 K001-260618
+- name: ❓其他|--|11h|31 K001-260618
   password: sZnD8GTz
   port: 42000
   server: 144.225.47.158
@@ -1211,7 +1190,7 @@ proxies:
   type: socks5
   username: DJy1T0dt
   udp: true
-- name: 🇹🇭泰国|--|15h|9 K001-260618
+- name: 🇹🇭泰国|--|17h|9 K001-260618
   password: YlRoWvE0dL_cUqS94wPeKnA4
   port: 62000
   server: 87.84.49.140
@@ -1220,7 +1199,7 @@ proxies:
   type: socks5
   username: ks878449260d
   udp: true
-- name: 🇲🇽墨西哥|--|9h|6 B007-260618
+- name: 🇲🇽墨西哥|--|11h|6 B007-260618
   password: KsPAxZGn
   port: 42000
   server: 94.194.166.52
@@ -1229,7 +1208,7 @@ proxies:
   type: socks5
   username: userLRgK
   udp: true
-- name: 🇯🇵日本|--|9h|39 K001-260618
+- name: 🇯🇵日本|--|11h|39 K001-260618
   password: J5rM2xL9
   port: 42000
   server: 103.248.150.238
@@ -1238,7 +1217,7 @@ proxies:
   type: socks5
   username: tB4vN7qP
   udp: true
-- name: 🇯🇵日本|--|9h|40 K001-260618
+- name: 🇯🇵日本|--|11h|40 K001-260618
   password: EGJDy5Kg
   port: 42000
   server: 103.248.150.50
@@ -1247,7 +1226,7 @@ proxies:
   type: socks5
   username: paZFN3JA
   udp: true
-- name: 🇲🇽墨西哥|--|9h|7 K001-260618
+- name: 🇲🇽墨西哥|--|11h|7 K001-260618
   password: DJy1T0dt
   port: 42000
   server: 144.225.47.161
@@ -1256,7 +1235,7 @@ proxies:
   type: socks5
   username: Tek2x6av
   udp: true
-- name: 🇲🇽墨西哥|--|9h|8 K001-260618
+- name: 🇲🇽墨西哥|--|11h|8 K001-260618
   password: sZnD8GTz
   port: 42000
   server: 144.225.47.68
@@ -1265,7 +1244,7 @@ proxies:
   type: socks5
   username: DJy1T0dt
   udp: true
-- name: 🇹🇭泰国|--|9h|12 K001-260618
+- name: 🇹🇭泰国|--|11h|12 K001-260618
   password: zdnivBaI
   port: 62000
   server: 109.66.136.242
@@ -1274,7 +1253,7 @@ proxies:
   type: socks5
   username: r3ZzP8WW
   udp: true
-- name: 🇹🇭泰国|--|9h|13 K001-260618
+- name: 🇹🇭泰国|--|11h|13 K001-260618
   password: zdnivBaI
   port: 62000
   server: 109.66.136.234
@@ -1283,7 +1262,7 @@ proxies:
   type: socks5
   username: r3ZzP8WW
   udp: true
-- name: 🇹🇭泰国|--|9h|17 R002-260618
+- name: 🇹🇭泰国|--|11h|17 R002-260618
   password: VAwyJQX0iKMJiyCw5UVK9wGH
   port: 42000
   server: 103.14.164.126
@@ -1291,7 +1270,7 @@ proxies:
   type: socks5
   username: route164JIa2CBPxfy
   udp: true
-- name: 🇺🇸美国|--|9h|287 R002-260618
+- name: 🇺🇸美国|--|11h|287 R002-260618
   password: Elysia20009=
   port: 8001
   server: disp.oxylabs.io
@@ -1299,7 +1278,7 @@ proxies:
   type: socks5
   username: user-disp_7bfce1e5
   udp: true
-- name: 🇹🇭泰国|--|9h|18 R002-260618
+- name: 🇹🇭泰国|--|11h|18 R002-260618
   password: 7b2958
   port: 42000
   server: 103.13.213.185
@@ -1307,7 +1286,7 @@ proxies:
   type: socks5
   username: usercd7b
   udp: true
-- name: 🇮🇩印度尼西亚|--|9h|3 R002-260618
+- name: 🇮🇩印度尼西亚|--|11h|3 R002-260618
   password: KzL82W3E
   port: 62000
   server: 198.87.102.86
@@ -1315,7 +1294,7 @@ proxies:
   type: socks5
   username: Q7rN4d2S
   udp: true
-- name: 🇯🇵日本|--|9h|50 R002-260618
+- name: 🇯🇵日本|--|11h|50 R002-260618
   password: ZWCdC3C1
   port: 42000
   server: 103.248.150.166
@@ -1323,7 +1302,7 @@ proxies:
   type: socks5
   username: x0dM1dTw
   udp: true
-- name: ❓其他|--|9h|1 R002-260618
+- name: ❓其他|--|11h|1 R002-260618
   port: 9443
   server: 152.233.16.174
   skip-cert-verify: true
@@ -1331,7 +1310,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇺🇸美国|--|9h|4 P002-260618
+- name: 🇺🇸美国|--|11h|4 P002-260618
   password: None
   port: 9002
   server: 138.199.35.210
@@ -1340,7 +1319,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇳🇱荷兰|--|9h|6 R002-260618
+- name: 🇳🇱荷兰|--|11h|6 R002-260618
   port: 9443
   server: 149.36.51.161
   skip-cert-verify: true
@@ -1348,7 +1327,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇬🇷希腊|--|9h|1 P002-260618
+- name: 🇬🇷希腊|--|11h|1 P002-260618
   password: None
   port: 443
   server: 149.22.85.65
@@ -1357,7 +1336,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇳🇱荷兰|--|9h|9 K001-260618
+- name: 🇳🇱荷兰|--|11h|9 K001-260618
   password: e4b72b531a2d10900519
   port: 443
   server: 82.196.9.7
@@ -1367,7 +1346,7 @@ proxies:
   type: http
   username: testuser1
   udp: true
-- name: 🇮🇪爱尔兰|--|9h|1 R002-260618
+- name: 🇮🇪爱尔兰|--|11h|1 R002-260618
   port: 443
   server: 149.88.96.1
   skip-cert-verify: true
@@ -1375,7 +1354,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇺🇸美国|--|9h|13 R002-260618
+- name: 🇺🇸美国|--|11h|13 R002-260618
   password: ''
   port: 443
   server: 149.88.21.129
@@ -1386,7 +1365,7 @@ proxies:
   udp: true
   username: ''
   x-toolall-mihomo: true
-- name: 🇺🇸美国|--|9h|39 R002-260618
+- name: 🇺🇸美国|--|11h|39 R002-260618
   password: ''
   port: 9002
   server: 138.199.35.200
@@ -1397,7 +1376,7 @@ proxies:
   udp: true
   username: ''
   x-toolall-mihomo: true
-- name: 🇷🇴罗马尼亚|--|9h|7 R002-260618
+- name: 🇷🇴罗马尼亚|--|11h|7 R002-260618
   password: ''
   port: 9002
   server: 193.176.84.16
@@ -1408,7 +1387,7 @@ proxies:
   udp: true
   username: ''
   x-toolall-mihomo: true
-- name: 🇨🇦加拿大|--|9h|5 R002-260618
+- name: 🇨🇦加拿大|--|11h|5 R002-260618
   password: None
   port: 9443
   server: 149.88.98.81
@@ -1418,7 +1397,7 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇺🇸美国|--|9h|43 R002-260618
+- name: 🇺🇸美国|--|11h|43 R002-260618
   password: d0rfia3gczd6
   port: 44445
   server: brd.superproxy.io
@@ -1428,7 +1407,7 @@ proxies:
   username: brd-customer-hl_9221adb1-zone-isp_proxy1-ip-158.46.217.42
   udp: true
   sni: brd.superproxy.io
-- name: ❓其他|--|9h|11 R002-260618
+- name: ❓其他|--|11h|11 R002-260618
   port: 443
   server: fan.571589.xyz
   sub_tag: R002-260618
@@ -1438,7 +1417,7 @@ proxies:
   sni: fan.571589.xyz
   skip-cert-verify: true
   x-toolall-mihomo: true
-- name: 🇷🇴罗马尼亚|--|9h|10 Z001-260618
+- name: 🇷🇴罗马尼亚|--|11h|10 Z001-260618
   port: 9002
   server: 193.176.84.21
   skip-cert-verify: true
@@ -1446,7 +1425,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇭🇺匈牙利|--|9h|1 R002-260618
+- name: 🇭🇺匈牙利|--|11h|1 R002-260618
   port: 443
   server: 146.70.203.18
   skip-cert-verify: true
@@ -1455,7 +1434,7 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇷🇴罗马尼亚|--|9h|13 R002-260618
+- name: 🇷🇴罗马尼亚|--|11h|13 R002-260618
   port: 9002
   server: 193.176.84.22
   skip-cert-verify: true
@@ -1463,7 +1442,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇨🇦加拿大|--|9h|11 R002-260618
+- name: 🇨🇦加拿大|--|11h|11 R002-260618
   port: 9443
   server: 149.57.28.9
   skip-cert-verify: true
@@ -1472,7 +1451,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇺🇸美国|--|9h|107 R002-260618
+- name: 🇺🇸美国|--|11h|107 R002-260618
   password: ''
   port: 9002
   server: 138.199.35.197
@@ -1483,7 +1462,7 @@ proxies:
   udp: true
   username: ''
   x-toolall-mihomo: true
-- name: ❓其他|--|9h|26 R002-260618
+- name: ❓其他|--|11h|26 R002-260618
   port: 443
   server: 146.70.242.130
   skip-cert-verify: true
@@ -1492,7 +1471,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇳🇱荷兰|--|9h|73 R002-260618
+- name: 🇳🇱荷兰|--|11h|73 R002-260618
   port: 19362
   server: 51.159.225.197
   skip-cert-verify: true
@@ -1500,7 +1479,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇺🇸美国|--|9h|122 R002-260618
+- name: 🇺🇸美国|--|11h|122 R002-260618
   port: 443
   server: 149.22.88.65
   skip-cert-verify: true
@@ -1508,7 +1487,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇫🇷法国|--|9h|24 R002-260618
+- name: 🇫🇷法国|--|11h|24 R002-260618
   port: 443
   server: 149.102.245.65
   skip-cert-verify: true
@@ -1516,7 +1495,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇳🇱荷兰|--|9h|97 P002-260618
+- name: 🇳🇱荷兰|--|11h|97 P002-260618
   password: 'null'
   port: 443
   server: 185.140.209.235
@@ -1526,7 +1505,7 @@ proxies:
   type: http
   username: 'null'
   udp: true
-- name: ❓其他|--|9h|35 R002-260618
+- name: ❓其他|--|11h|35 R002-260618
   password: 'null'
   port: 9002
   server: 193.176.84.35
@@ -1537,7 +1516,7 @@ proxies:
   type: http
   username: 'null'
   udp: true
-- name: 🇺🇸美国|--|9h|275 R002-260618
+- name: 🇺🇸美国|--|11h|275 R002-260618
   password: ''
   port: 9443
   server: 38.95.111.226
@@ -1548,7 +1527,7 @@ proxies:
   udp: true
   username: ''
   x-toolall-mihomo: true
-- name: 🇨🇿捷克|--|9h|5 R002-260618
+- name: 🇨🇿捷克|--|11h|5 R002-260618
   password: ''
   port: 443
   server: 185.216.35.66
@@ -1559,7 +1538,7 @@ proxies:
   udp: true
   username: ''
   x-toolall-mihomo: true
-- name: 🇺🇸美国|--|9h|277 R002-260618
+- name: 🇺🇸美国|--|11h|277 R002-260618
   password: ''
   port: 9002
   server: 138.199.35.207
@@ -1570,7 +1549,7 @@ proxies:
   udp: true
   username: ''
   x-toolall-mihomo: true
-- name: 🇺🇸美国|--|9h|278 R002-260618
+- name: 🇺🇸美国|--|11h|278 R002-260618
   password: 'null'
   port: 9002
   server: 138.199.35.219
@@ -1581,7 +1560,7 @@ proxies:
   type: http
   username: 'null'
   udp: true
-- name: 🇳🇱荷兰|--|9h|147 R002-260618
+- name: 🇳🇱荷兰|--|11h|147 R002-260618
   password: ''
   port: 23856
   server: 51.159.225.196
@@ -1592,7 +1571,7 @@ proxies:
   udp: true
   username: ''
   x-toolall-mihomo: true
-- name: 🇺🇸美国|--|9h|280 R002-260618
+- name: 🇺🇸美国|--|11h|280 R002-260618
   password: 'null'
   port: 9002
   server: 138.199.35.206
@@ -1602,7 +1581,7 @@ proxies:
   type: http
   username: 'null'
   udp: true
-- name: 🇷🇴罗马尼亚|--|9h|31 R002-260618
+- name: 🇷🇴罗马尼亚|--|11h|31 R002-260618
   port: 9002
   server: 193.176.84.39
   skip-cert-verify: true
@@ -1610,7 +1589,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇸🇬新加坡|--|9h|49 R002-260618
+- name: 🇸🇬新加坡|--|11h|49 R002-260618
   password: x
   port: 7173
   server: by-us-fmt-5-edge-4.bringyour.com
@@ -1620,7 +1599,7 @@ proxies:
   username: 06H4KQF6AM167B9D5RK750L7OAT50ICDQSR7RBE5U5ANUA066GHQLG9INS
   udp: true
   sni: by-us-fmt-5-edge-4.bringyour.com
-- name: 🇷🇴罗马尼亚|--|9h|32 R002-260618
+- name: 🇷🇴罗马尼亚|--|11h|32 R002-260618
   password: 'null'
   port: 9002
   server: 193.176.84.19
@@ -1630,7 +1609,7 @@ proxies:
   type: http
   username: 'null'
   udp: true
-- name: ❓其他|--|9h|54 R002-260618
+- name: ❓其他|--|11h|54 R002-260618
   password: 'null'
   port: 443
   server: fan.365747.xyz
@@ -1640,7 +1619,7 @@ proxies:
   type: http
   username: 'null'
   udp: true
-- name: ❓其他|--|9h|55 R002-260618
+- name: ❓其他|--|11h|55 R002-260618
   password: ''
   port: 9443
   server: 38.165.231.71
@@ -1651,7 +1630,7 @@ proxies:
   udp: true
   username: ''
   x-toolall-mihomo: true
-- name: 🇺🇸美国|--|9h|281 R002-260618
+- name: 🇺🇸美国|--|11h|281 R002-260618
   port: 443
   server: 149.34.248.65
   skip-cert-verify: true
@@ -1660,7 +1639,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇺🇸美国|--|9h|282 R002-260618
+- name: 🇺🇸美国|--|11h|282 R002-260618
   port: 443
   server: fan.226278.xyz
   sub_tag: R002-260618
@@ -1668,7 +1647,7 @@ proxies:
   type: http
   udp: true
   sni: fan.226278.xyz
-- name: 🇷🇴罗马尼亚|--|9h|33 R002-260618
+- name: 🇷🇴罗马尼亚|--|11h|33 R002-260618
   port: 9002
   server: 193.176.84.34
   skip-cert-verify: true
@@ -1676,7 +1655,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇸🇬新加坡|--|9h|50 R002-260618
+- name: 🇸🇬新加坡|--|11h|50 R002-260618
   password: ''
   port: 9443
   server: 149.88.99.209
@@ -1687,7 +1666,7 @@ proxies:
   udp: true
   username: ''
   x-toolall-mihomo: true
-- name: 🇺🇸美国|--|9h|297 R002-260618
+- name: 🇺🇸美国|--|11h|297 R002-260618
   password: gs4BXwT6SW
   port: 10988
   server: 154.26.192.123
@@ -1695,13 +1674,13 @@ proxies:
   type: http
   username: fQ67Dpe5dU
   udp: true
-- name: 🇭🇰香港|--|13h|zhuhai.uk
+- name: 🇭🇰香港|--|15h|zhuhai.uk
   type: socks5
   server: 47.242.19.215
   port: 8899
   username: admin
   password: admin
-- name: 🇺🇸美国|--|13h|41 R002-260618
+- name: 🇺🇸美国|--|15h|41 R002-260618
   password: 'null'
   port: 9002
   server: 138.199.35.220
@@ -1711,7 +1690,7 @@ proxies:
   type: http
   username: 'null'
   udp: true
-- name: ❓其他|--|9h|12 R002-260618
+- name: ❓其他|--|11h|12 R002-260618
   port: 9443
   server: 161.129.60.66
   skip-cert-verify: true
@@ -1719,7 +1698,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: ❓其他|--|13h|25 R002-260618
+- name: ❓其他|--|15h|25 R002-260618
   port: 9002
   server: 138.199.35.201
   skip-cert-verify: true
@@ -1728,7 +1707,7 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇹🇼台湾|--|9h|32 R002-260618
+- name: 🇹🇼台湾|--|11h|32 R002-260618
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 1443
   server: twmoon1-cdn-route.couldflare-cdn.com
@@ -1739,7 +1718,7 @@ proxies:
   username: mrwdfNTD8M79LCukCieldrqZWqs=
   udp: true
 - client-fingerprint: chrome
-  name: 🇩🇪德国|--|7h|14 A004-260618
+  name: 🇩🇪德国|--|9h|14 A004-260618
   network: tcp
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   port: 20003
@@ -1751,7 +1730,7 @@ proxies:
   sni: sclass-c2.catcat321.com
   servername: sclass-c2.catcat321.com
   x-toolall-mihomo: true
-- name: 🇵🇭菲律宾|--|9h|1 R002-260618
+- name: 🇵🇭菲律宾|--|11h|1 R002-260618
   password: 1ivrel5u
   port: 42000
   server: 103.18.230.167
@@ -1759,7 +1738,7 @@ proxies:
   type: socks5
   username: upnti4lz
   udp: true
-- name: 🇻🇳越南|--|9h|4 K001-260618
+- name: 🇻🇳越南|--|11h|4 K001-260618
   password: jHsK2gqs
   port: 62000
   server: 103.184.113.190
@@ -1768,7 +1747,7 @@ proxies:
   type: socks5
   username: qT46DZLv
   udp: true
-- name: 🇹🇭泰国|--|3h|22 K001-260618
+- name: 🇹🇭泰国|--|5h|22 K001-260618
   password: zdnivBaI
   port: 62000
   server: 109.66.136.194
@@ -1777,7 +1756,7 @@ proxies:
   type: socks5
   username: r3ZzP8WW
   udp: true
-- name: 🇹🇭泰国|--|3h|23 K001-260618
+- name: 🇹🇭泰国|--|5h|23 K001-260618
   password: KT5hiU8o
   port: 42000
   server: 104.234.70.136
@@ -1786,7 +1765,7 @@ proxies:
   type: socks5
   username: rnt2L4XO
   udp: true
-- name: 🇹🇭泰国|--|3h|25 K001-260618
+- name: 🇹🇭泰国|--|5h|25 K001-260618
   password: KT5hiU8o
   port: 42000
   server: 104.234.70.82
@@ -1795,13 +1774,13 @@ proxies:
   type: socks5
   username: rnt2L4XO
   udp: true
-- name: 🇵🇭菲律宾|--|3h|zhuhai.uk
+- name: 🇵🇭菲律宾|--|5h|zhuhai.uk
   type: socks5
   server: 103.18.230.166
   port: 42000
   username: um3v8zkl
   password: jpmqsctc
-- name: 🇷🇴罗马尼亚|--|9h|6 R002-260618
+- name: 🇷🇴罗马尼亚|--|11h|6 R002-260618
   password: 'null'
   port: 9002
   server: 193.176.84.33
@@ -1812,7 +1791,7 @@ proxies:
   type: http
   username: 'null'
   udp: true
-- name: 🇺🇸美国|--|9h|40 R002-260618
+- name: 🇺🇸美国|--|11h|40 R002-260618
   password: 'null'
   port: 9002
   server: 138.199.35.198
@@ -1823,7 +1802,7 @@ proxies:
   type: http
   username: 'null'
   udp: true
-- name: 🇧🇬保加利亚|--|3h|5 R002-260618
+- name: 🇧🇬保加利亚|--|5h|5 R002-260618
   password: None
   port: 443
   server: 185.94.192.210
@@ -1833,7 +1812,7 @@ proxies:
   type: http
   udp: true
   x-toolall-mihomo: true
-- name: 🇸🇬新加坡|--|3h|9 R002-260618
+- name: 🇸🇬新加坡|--|5h|9 R002-260618
   port: 443
   server: 154.26.139.24
   skip-cert-verify: true
@@ -1841,7 +1820,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇷🇴罗马尼亚|--|9h|15 R002-260618
+- name: 🇷🇴罗马尼亚|--|11h|15 R002-260618
   password: 'null'
   port: 9002
   server: 193.176.84.31
@@ -1851,7 +1830,7 @@ proxies:
   type: http
   username: 'null'
   udp: true
-- name: 🇷🇴罗马尼亚|--|3h|16 R002-260618
+- name: 🇷🇴罗马尼亚|--|5h|16 R002-260618
   password: 'null'
   port: 9002
   server: 193.176.84.27
@@ -1861,7 +1840,7 @@ proxies:
   type: http
   username: 'null'
   udp: true
-- name: 🇳🇱荷兰|--|9h|78
+- name: 🇳🇱荷兰|--|11h|78
   password: 'null'
   port: 9002
   server: 84.17.47.123
@@ -1870,7 +1849,7 @@ proxies:
   type: http
   username: 'null'
   udp: true
-- name: 🇷🇴罗马尼亚|--|3h|22 R002-260618
+- name: 🇷🇴罗马尼亚|--|5h|22 R002-260618
   port: 9002
   server: 193.176.84.25
   skip-cert-verify: true
@@ -1878,7 +1857,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇺🇸美国|--|3h|121 R002-260618
+- name: 🇺🇸美国|--|5h|121 R002-260618
   port: 443
   server: 137.175.22.40
   skip-cert-verify: true
@@ -1886,7 +1865,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇵🇱波兰|--|9h|10 P002-260618
+- name: 🇵🇱波兰|--|11h|10 P002-260618
   password: None
   port: 443
   server: 37.120.156.18
@@ -1895,7 +1874,7 @@ proxies:
   tls: true
   type: http
   udp: true
-- name: 🇷🇴罗马尼亚|--|9h|29 R002-260618
+- name: 🇷🇴罗马尼亚|--|11h|29 R002-260618
   password: 'null'
   port: 9002
   server: 193.176.84.26
@@ -1905,7 +1884,7 @@ proxies:
   type: http
   username: 'null'
   udp: true
-- name: 🇯🇵日本|--|9h|49 R002-260618
+- name: 🇯🇵日本|--|11h|49 R002-260618
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 443
   server: jpgmo102-cdn-route.couldflare-cdn.com
@@ -1915,19 +1894,19 @@ proxies:
   username: mrwdfNTD8M79LCukCieldrqZWqs=
   udp: true
   sni: jpgmo102-cdn-route.couldflare-cdn.com
-- name: 🇺🇸美国|--|3h|zhuhai.uk 03
+- name: 🇺🇸美国|--|5h|zhuhai.uk 03
   type: http
   server: 138.199.35.196
   port: 9002
   tls: true
   skip-cert-verify: true
-- name: 🇩🇰丹麦|--|3h|zhuhai.uk
+- name: 🇩🇰丹麦|--|5h|zhuhai.uk
   type: http
   server: 185.245.84.50
   port: 443
   tls: true
   skip-cert-verify: true
-- name: 🇺🇸美国|--|3h|zhuhai.uk 04
+- name: 🇺🇸美国|--|5h|zhuhai.uk 04
   type: http
   server: 138.199.35.207
   port: 9002
@@ -1935,7 +1914,7 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- name: 🇺🇸美国|--|3h|zhuhai.uk 05
+- name: 🇺🇸美国|--|5h|zhuhai.uk 05
   type: http
   server: 138.199.35.211
   port: 9002
@@ -1943,25 +1922,25 @@ proxies:
   password: None
   tls: true
   skip-cert-verify: true
-- name: 🇮🇹意大利|--|3h|zhuhai.uk
+- name: 🇮🇹意大利|--|5h|zhuhai.uk
   type: http
   server: 93.42.177.250
   port: 443
   tls: true
   skip-cert-verify: true
-- name: 🇩🇪德国|--|3h|zhuhai.uk
+- name: 🇩🇪德国|--|5h|zhuhai.uk
   type: http
   server: 158.173.154.2
   port: 9002
   tls: true
   skip-cert-verify: true
-- name: 🇱🇻拉脱维亚|--|3h|zhuhai.uk
+- name: 🇱🇻拉脱维亚|--|5h|zhuhai.uk
   type: http
   server: 85.203.39.130
   port: 443
   tls: true
   skip-cert-verify: true
-- name: 🇺🇸美国|--|3h|zhuhai.uk 08
+- name: 🇺🇸美国|--|5h|zhuhai.uk 08
   type: http
   server: 138.199.35.219
   port: 9002
@@ -1969,13 +1948,13 @@ proxies:
   password: None
   tls: true
   skip-cert-verify: true
-- name: 🇺🇸美国|--|3h|zhuhai.uk 10
+- name: 🇺🇸美国|--|5h|zhuhai.uk 10
   type: http
   server: 138.199.35.217
   port: 9002
   tls: true
   skip-cert-verify: true
-- name: 🇺🇸美国|--|3h|zhuhai.uk 12
+- name: 🇺🇸美国|--|5h|zhuhai.uk 12
   type: http
   server: 38.28.193.188
   port: 443
@@ -1983,42 +1962,26 @@ proxies:
   password: 'null'
   tls: true
   skip-cert-verify: true
-- client-fingerprint: chrome
-  name: 🇹🇼台湾|--|3h|TWN
-  password: 0324fbc29561
-  port: 443
-  server: mfjh645drfj1dr6j5.df6h451rh.xin
-  skip-cert-verify: true
-  sni: px.ads.linkedin.com
-  type: anytls
-  udp: true
-  servername: px.ads.linkedin.com
-  sub_tag: R002-260618
-  x-toolall-mihomo: true
-- name: 🇺🇸美国|--|3h|13
-  server: 172.245.106.236
+- alterId: 0
+  cipher: auto
+  network: http
   port: 23567
+  server: 172.245.106.236
+  skip-cert-verify: true
   type: vmess
   uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
-  alterId: 0
-  cipher: auto
-  tls: false
-  alpn:
-  - ''
-  skip-cert-verify: true
-  network: http
+  name: 🇺🇸美国|--|5h|463
   http-opts:
-    method: GET
-    path:
-    - /x
     headers:
       Host:
       - down-cdn.dingtalk.com
-  udp: true
+    path:
+    - /x
   sub_tag: B007-260618
+  udp: true
   xudp: true
   packet-encoding: xudp
-- name: 🇹🇭泰国|--|3h|24 K001-260618
+- name: 🇹🇭泰国|--|5h|24 K001-260618
   password: ao3W5ZML
   port: 42000
   server: 168.222.8.66
@@ -2027,33 +1990,7 @@ proxies:
   type: socks5
   username: JPjarpW3
   udp: true
-- name: 🇮🇹意大利|--|<1h|24 K001-260618
-  password: JdFlrZhqHP
-  port: 1080
-  server: 69.16.157.244
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  type: socks5
-  username: ufCobhydz4Wd
-  udp: true
-- name: 🇹🇭泰国|--|<1h|27 K001-260618
-  password: ao3W5ZML
-  port: 42000
-  server: 168.222.8.4
-  skip-cert-verify: true
-  sub_tag: K001-260618
-  type: socks5
-  username: JPjarpW3
-  udp: true
-- name: 🇺🇸美国|--|<1h|73 R002-260618
-  port: 443
-  server: 137.175.22.41
-  skip-cert-verify: true
-  sub_tag: R002-260618
-  tls: true
-  type: http
-  udp: true
-- name: 🇹🇼台湾|--|1h|36 R002-260618
+- name: 🇹🇼台湾|--|3h|36 R002-260618
   password: exaxgqkKkd0TAMrCxeonWg==
   port: 443
   server: tw4-cdn-route.couldflare-cdn.com
@@ -2063,7 +2000,45 @@ proxies:
   type: http
   username: mrwdfNTD8M79LCukCieldrqZWqs=
   udp: true
-- name: 🇹🇼台湾|--|<1h|40 R002-260618
+- name: ❓其他|--|3h|http-84.17.47.149
+  server: 84.17.47.149
+  port: 9002
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: ❓其他|--|3h|http-149.36.50.1
+  server: 149.36.50.1
+  port: 443
+  type: http
+  tls: true
+  skip-cert-verify: true
+- name: 🇮🇹意大利|--|2h|24 K001-260618
+  password: JdFlrZhqHP
+  port: 1080
+  server: 69.16.157.244
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  username: ufCobhydz4Wd
+  udp: true
+- name: 🇹🇭泰国|--|2h|27 K001-260618
+  password: ao3W5ZML
+  port: 42000
+  server: 168.222.8.4
+  skip-cert-verify: true
+  sub_tag: K001-260618
+  type: socks5
+  username: JPjarpW3
+  udp: true
+- name: 🇺🇸美国|--|2h|73 R002-260618
+  port: 443
+  server: 137.175.22.41
+  skip-cert-verify: true
+  sub_tag: R002-260618
+  tls: true
+  type: http
+  udp: true
+- name: 🇹🇼台湾|--|2h|40 R002-260618
   password: x
   port: 7167
   server: by-us-fmt-5-edge-3.bringyour.com
@@ -2073,7 +2048,7 @@ proxies:
   username: 06H4KP6CJSA442OPFG9VKANMIK7FP6SPBOQN0NGKO1NDNVE6L8EL9QSETC
   udp: true
   sni: by-us-fmt-5-edge-3.bringyour.com
-- name: ❓其他|--|<1h|83 R002-260618
+- name: ❓其他|--|2h|83 R002-260618
   password: x
   port: 7161
   server: by-us-fmt-5-edge-4.bringyour.com
@@ -2083,27 +2058,15 @@ proxies:
   type: http
   username: 06H2RQBDDR1V1JAO9A43KFSH694AMV4J008E39UP6MI21BGTJ4TOKUJLOK
   udp: true
-- name: ❓其他|--|1h|http-84.17.47.149
-  server: 84.17.47.149
-  port: 9002
-  type: http
-  tls: true
-  skip-cert-verify: true
-- name: ❓其他|--|1h|http-149.36.50.1
-  server: 149.36.50.1
-  port: 443
-  type: http
-  tls: true
-  skip-cert-verify: true
 - port: 10808
   server: 101.36.104.239
   type: socks5
-  name: 🇯🇵日本|--|13h|zhuhai.uk 02
+  name: 🇯🇵日本|--|15h|zhuhai.uk 02
 - port: 10808
   server: 101.36.104.46
   type: socks5
-  name: 🇯🇵日本|--|13h|zhuhai.uk
-- name: 🇺🇸美国|--|9h|251 B007-260618
+  name: 🇯🇵日本|--|15h|zhuhai.uk
+- name: 🇺🇸美国|--|11h|251 B007-260618
   password: 75bPoRcB
   port: 62000
   server: 216.132.114.27
@@ -2112,7 +2075,7 @@ proxies:
   type: socks5
   username: JzufiJ62
   udp: true
-- name: 🇻🇳越南|--|9h|3 K001-260618
+- name: 🇻🇳越南|--|11h|3 K001-260618
   password: jHsK2gqs
   port: 62000
   server: 103.184.113.236
@@ -2168,7 +2131,7 @@ proxy-groups:
   - 🇫🇷法国|--|2d|38 R002-260618
   - 🇹🇭泰国|--|2d|5 M003-260806
   - 🇭🇰香港|--|2d|00e007
-  - 🇺🇸美国|--|2d|142 R002-260618
+  - 🇺🇸美国|--|2d|21
   - ❓其他|--|2d|NE 37
   - 🇪🇪爱沙尼亚|--|2d|072430
   - 🇭🇰香港|--|2d|102 K001-260618
@@ -2183,178 +2146,175 @@ proxy-groups:
   - 🇭🇰香港|--|1d|ProxyPool HKG
   - 🇳🇱荷兰|--|1d|67 A004-260618
   - 🇺🇸美国|--|2d|279 R002-260618
+  - 🇪🇪爱沙尼亚|--|1d|c9e2ae
   - 🇱🇹立陶宛|--|1d|df0013
   - 🇱🇹立陶宛|--|1d|10 M003-260806
-  - 🇪🇪爱沙尼亚|--|1d|25 M003-260806
-  - ❓其他|--|1d|vless-2123048673
-  - 🇱🇹立陶宛|--|1d|2
-  - 🇹🇭泰国|--|17h|zhuhai.uk
-  - 🇮🇩印度尼西亚|--|23h|2 K001-260618
-  - 🇳🇱荷兰|--|23h|16 R002-260618
-  - 🇳🇱荷兰|--|23h|34 R002-260618
-  - 🇷🇴罗马尼亚|--|23h|17 R002-260618
-  - 🇳🇱荷兰|--|23h|81 R002-260618
-  - 🇷🇴罗马尼亚|--|23h|25 R002-260618
-  - 🇻🇳越南|--|17h|zhuhai.uk
-  - 🇩🇪德国|--|17h|zhuhai.uk
-  - 🇳🇱荷兰|--|17h|zhuhai.uk
-  - 🇸🇬新加坡|--|17h|zhuhai.uk 02
-  - 🇸🇬新加坡|--|17h|zhuhai.uk
-  - 🇺🇸美国|--|17h|zhuhai.uk 17
-  - 🇺🇸美国|--|17h|018
-  - 🇹🇭泰国|--|23h|4 A004-260618
-  - 🇹🇭泰国|--|23h|6 A004-260618
-  - ❓其他|--|23h|32 M003-260806
-  - 🇹🇭泰国|--|15h|8 B007-260618
-  - 🇹🇭泰国|--|15h|10 K001-260618
-  - 🇹🇭泰国|--|15h|11 K001-260618
-  - 🇳🇱荷兰|--|15h|10 R002-260618
-  - 🇷🇴罗马尼亚|--|15h|3 R002-260618
-  - 🇳🇱荷兰|--|15h|94 R002-260618
-  - 🇺🇸美国|--|15h|zhuhai.uk 03
-  - 🇺🇸美国|--|17h|zhuhai.uk 06
-  - 🇺🇸美国|--|17h|zhuhai.uk 08
-  - 🇺🇸美国|--|15h|zhuhai.uk 21
-  - 🇹🇭泰国|--|15h|7 A004-260618
-  - 🇺🇸美国|--|23h|292 R002-260618
-  - 🇬🇧英国|--|13h|speednode 0008
-  - 🇺🇸美国|--|13h|speednode 0027
-  - 🇩🇪德国|--|13h|2
-  - 🇨🇭瑞士|--|13h|2 K001-260618
-  - 🇧🇦波黑|--|13h|1 P002-260618
-  - 🇧🇪比利时|--|13h|speednode 0001
-  - 🇩🇪德国|--|13h|speednode 0003
-  - 🇳🇱荷兰|--|13h|speednode 0014
-  - 🇬🇷希腊|--|13h|2 R002-260618
-  - 🇺🇸美国|--|13h|83 R002-260618
-  - 🇧🇷巴西|--|13h|speednode 0002
-  - 🇮🇪爱尔兰|--|13h|speednode 0009
-  - 🇮🇪爱尔兰|--|13h|speednode 0010
-  - 🇭🇰香港|--|13h|zhuhai.uk 02
-  - 🇺🇸美国|--|13h|zhuhai.uk 02
-  - 🇺🇸美国|--|13h|zhuhai.uk 04
-  - 🇺🇸美国|--|13h|zhuhai.uk 09
-  - 🇺🇸美国|--|13h|zhuhai.uk 10
-  - 🇺🇸美国|--|13h|zhuhai.uk 11
-  - 🇺🇸美国|--|13h|zhuhai.uk 14
-  - 🇺🇸美国|--|13h|zhuhai.uk 15
-  - 🇺🇸美国|--|13h|zhuhai.uk
-  - 🇺🇸美国|--|13h|23
-  - 🇭🇰香港|--|21h|2 @ripaojiedian
-  - 🇭🇰香港|--|11h|zhuhai.uk
-  - 🇹🇼台湾|--|13h|TWN 2
-  - 🇲🇽墨西哥|--|9h|1 K001-260618
-  - 🇺🇸美国|--|15h|31 K001-260618
-  - 🇹🇭泰国|--|9h|1 K001-260618
-  - 🇹🇭泰国|--|9h|2 K001-260618
-  - 🇸🇬新加坡|--|9h|8 K001-260618
-  - 🇲🇽墨西哥|--|9h|2 R002-260618
-  - 🇲🇽墨西哥|--|9h|3 K001-260618
-  - 🇮🇩印度尼西亚|--|9h|1 K001-260618
-  - 🇲🇽墨西哥|--|9h|4 K001-260618
-  - 🇲🇽墨西哥|--|9h|5 K001-260618
-  - ❓其他|--|9h|31 K001-260618
-  - 🇹🇭泰国|--|15h|9 K001-260618
-  - 🇲🇽墨西哥|--|9h|6 B007-260618
-  - 🇯🇵日本|--|9h|39 K001-260618
-  - 🇯🇵日本|--|9h|40 K001-260618
-  - 🇲🇽墨西哥|--|9h|7 K001-260618
-  - 🇲🇽墨西哥|--|9h|8 K001-260618
-  - 🇹🇭泰国|--|9h|12 K001-260618
-  - 🇹🇭泰国|--|9h|13 K001-260618
-  - 🇹🇭泰国|--|9h|17 R002-260618
-  - 🇺🇸美国|--|9h|287 R002-260618
-  - 🇹🇭泰国|--|9h|18 R002-260618
-  - 🇮🇩印度尼西亚|--|9h|3 R002-260618
-  - 🇯🇵日本|--|9h|50 R002-260618
-  - ❓其他|--|9h|1 R002-260618
-  - 🇺🇸美国|--|9h|4 P002-260618
-  - 🇳🇱荷兰|--|9h|6 R002-260618
-  - 🇬🇷希腊|--|9h|1 P002-260618
-  - 🇳🇱荷兰|--|9h|9 K001-260618
-  - 🇮🇪爱尔兰|--|9h|1 R002-260618
-  - 🇺🇸美国|--|9h|13 R002-260618
-  - 🇺🇸美国|--|9h|39 R002-260618
-  - 🇷🇴罗马尼亚|--|9h|7 R002-260618
-  - 🇨🇦加拿大|--|9h|5 R002-260618
-  - 🇺🇸美国|--|9h|43 R002-260618
-  - ❓其他|--|9h|11 R002-260618
-  - 🇷🇴罗马尼亚|--|9h|10 Z001-260618
-  - 🇭🇺匈牙利|--|9h|1 R002-260618
-  - 🇷🇴罗马尼亚|--|9h|13 R002-260618
-  - 🇨🇦加拿大|--|9h|11 R002-260618
-  - 🇺🇸美国|--|9h|107 R002-260618
-  - ❓其他|--|9h|26 R002-260618
-  - 🇳🇱荷兰|--|9h|73 R002-260618
-  - 🇺🇸美国|--|9h|122 R002-260618
-  - 🇫🇷法国|--|9h|24 R002-260618
-  - 🇳🇱荷兰|--|9h|97 P002-260618
-  - ❓其他|--|9h|35 R002-260618
-  - 🇺🇸美国|--|9h|275 R002-260618
-  - 🇨🇿捷克|--|9h|5 R002-260618
-  - 🇺🇸美国|--|9h|277 R002-260618
-  - 🇺🇸美国|--|9h|278 R002-260618
-  - 🇳🇱荷兰|--|9h|147 R002-260618
-  - 🇺🇸美国|--|9h|280 R002-260618
-  - 🇷🇴罗马尼亚|--|9h|31 R002-260618
-  - 🇸🇬新加坡|--|9h|49 R002-260618
-  - 🇷🇴罗马尼亚|--|9h|32 R002-260618
-  - ❓其他|--|9h|54 R002-260618
-  - ❓其他|--|9h|55 R002-260618
-  - 🇺🇸美国|--|9h|281 R002-260618
-  - 🇺🇸美国|--|9h|282 R002-260618
-  - 🇷🇴罗马尼亚|--|9h|33 R002-260618
-  - 🇸🇬新加坡|--|9h|50 R002-260618
-  - 🇺🇸美国|--|9h|297 R002-260618
+  - 🇱🇹立陶宛|--|1d|e6ae5d
+  - 🇹🇭泰国|--|19h|zhuhai.uk
+  - 🇮🇩印度尼西亚|--|1d|2 K001-260618
+  - 🇳🇱荷兰|--|1d|16 R002-260618
+  - 🇳🇱荷兰|--|1d|34 R002-260618
+  - 🇷🇴罗马尼亚|--|1d|17 R002-260618
+  - 🇳🇱荷兰|--|1d|81 R002-260618
+  - 🇷🇴罗马尼亚|--|1d|25 R002-260618
+  - 🇻🇳越南|--|19h|zhuhai.uk
+  - 🇩🇪德国|--|19h|zhuhai.uk
+  - 🇳🇱荷兰|--|19h|zhuhai.uk
+  - 🇸🇬新加坡|--|19h|zhuhai.uk 02
+  - 🇸🇬新加坡|--|19h|zhuhai.uk
+  - 🇺🇸美国|--|19h|zhuhai.uk 17
+  - 🇺🇸美国|--|19h|018
+  - 🇹🇭泰国|--|1d|4 A004-260618
+  - 🇹🇭泰国|--|1d|6 A004-260618
+  - ❓其他|--|1d|32 M003-260806
+  - 🇹🇭泰国|--|17h|8 B007-260618
+  - 🇹🇭泰国|--|17h|10 K001-260618
+  - 🇹🇭泰国|--|17h|11 K001-260618
+  - 🇳🇱荷兰|--|17h|10 R002-260618
+  - 🇷🇴罗马尼亚|--|17h|3 R002-260618
+  - 🇳🇱荷兰|--|17h|94 R002-260618
+  - 🇺🇸美国|--|17h|zhuhai.uk 03
+  - 🇺🇸美国|--|19h|zhuhai.uk 06
+  - 🇺🇸美国|--|19h|zhuhai.uk 08
+  - 🇺🇸美国|--|17h|zhuhai.uk 21
+  - 🇹🇭泰国|--|17h|7 A004-260618
+  - 🇺🇸美国|--|1d|292 R002-260618
+  - 🇬🇧英国|--|15h|speednode 0008
+  - 🇺🇸美国|--|15h|speednode 0027
+  - 🇩🇪德国|--|15h|2
+  - 🇨🇭瑞士|--|15h|2 K001-260618
+  - 🇧🇦波黑|--|15h|1 P002-260618
+  - 🇧🇪比利时|--|15h|speednode 0001
+  - 🇩🇪德国|--|15h|speednode 0003
+  - 🇳🇱荷兰|--|15h|speednode 0014
+  - 🇬🇷希腊|--|15h|2 R002-260618
+  - 🇺🇸美国|--|15h|83 R002-260618
+  - 🇧🇷巴西|--|15h|speednode 0002
+  - 🇮🇪爱尔兰|--|15h|speednode 0009
+  - 🇮🇪爱尔兰|--|15h|speednode 0010
+  - 🇭🇰香港|--|15h|zhuhai.uk 02
+  - 🇺🇸美国|--|15h|zhuhai.uk 02
+  - 🇺🇸美国|--|15h|zhuhai.uk 04
+  - 🇺🇸美国|--|15h|zhuhai.uk 09
+  - 🇺🇸美国|--|15h|zhuhai.uk 10
+  - 🇺🇸美国|--|15h|zhuhai.uk 11
+  - 🇺🇸美国|--|15h|zhuhai.uk 14
+  - 🇺🇸美国|--|15h|zhuhai.uk 15
+  - 🇺🇸美国|--|15h|zhuhai.uk
+  - 🇺🇸美国|--|15h|23
+  - 🇭🇰香港|--|23h|2 @ripaojiedian
   - 🇭🇰香港|--|13h|zhuhai.uk
-  - 🇺🇸美国|--|13h|41 R002-260618
-  - ❓其他|--|9h|12 R002-260618
-  - ❓其他|--|13h|25 R002-260618
-  - 🇹🇼台湾|--|9h|32 R002-260618
-  - 🇩🇪德国|--|7h|14 A004-260618
-  - 🇵🇭菲律宾|--|9h|1 R002-260618
-  - 🇻🇳越南|--|9h|4 K001-260618
-  - 🇹🇭泰国|--|3h|22 K001-260618
-  - 🇹🇭泰国|--|3h|23 K001-260618
-  - 🇹🇭泰国|--|3h|25 K001-260618
-  - 🇵🇭菲律宾|--|3h|zhuhai.uk
-  - 🇷🇴罗马尼亚|--|9h|6 R002-260618
-  - 🇺🇸美国|--|9h|40 R002-260618
-  - 🇧🇬保加利亚|--|3h|5 R002-260618
-  - 🇸🇬新加坡|--|3h|9 R002-260618
-  - 🇷🇴罗马尼亚|--|9h|15 R002-260618
-  - 🇷🇴罗马尼亚|--|3h|16 R002-260618
-  - 🇳🇱荷兰|--|9h|78
-  - 🇷🇴罗马尼亚|--|3h|22 R002-260618
-  - 🇺🇸美国|--|3h|121 R002-260618
-  - 🇵🇱波兰|--|9h|10 P002-260618
-  - 🇷🇴罗马尼亚|--|9h|29 R002-260618
-  - 🇯🇵日本|--|9h|49 R002-260618
-  - 🇺🇸美国|--|3h|zhuhai.uk 03
-  - 🇩🇰丹麦|--|3h|zhuhai.uk
-  - 🇺🇸美国|--|3h|zhuhai.uk 04
-  - 🇺🇸美国|--|3h|zhuhai.uk 05
-  - 🇮🇹意大利|--|3h|zhuhai.uk
-  - 🇩🇪德国|--|3h|zhuhai.uk
-  - 🇱🇻拉脱维亚|--|3h|zhuhai.uk
-  - 🇺🇸美国|--|3h|zhuhai.uk 08
-  - 🇺🇸美国|--|3h|zhuhai.uk 10
-  - 🇺🇸美国|--|3h|zhuhai.uk 12
-  - 🇹🇼台湾|--|3h|TWN
-  - 🇺🇸美国|--|3h|13
-  - 🇹🇭泰国|--|3h|24 K001-260618
-  - 🇮🇹意大利|--|<1h|24 K001-260618
-  - 🇹🇭泰国|--|<1h|27 K001-260618
-  - 🇺🇸美国|--|<1h|73 R002-260618
-  - 🇹🇼台湾|--|1h|36 R002-260618
-  - 🇹🇼台湾|--|<1h|40 R002-260618
-  - ❓其他|--|<1h|83 R002-260618
-  - ❓其他|--|1h|http-84.17.47.149
-  - ❓其他|--|1h|http-149.36.50.1
-  - 🇯🇵日本|--|13h|zhuhai.uk 02
-  - 🇯🇵日本|--|13h|zhuhai.uk
-  - 🇺🇸美国|--|9h|251 B007-260618
-  - 🇻🇳越南|--|9h|3 K001-260618
+  - 🇲🇽墨西哥|--|11h|1 K001-260618
+  - 🇺🇸美国|--|17h|31 K001-260618
+  - 🇹🇭泰国|--|11h|1 K001-260618
+  - 🇹🇭泰国|--|11h|2 K001-260618
+  - 🇸🇬新加坡|--|11h|8 K001-260618
+  - 🇲🇽墨西哥|--|11h|2 R002-260618
+  - 🇲🇽墨西哥|--|11h|3 K001-260618
+  - 🇮🇩印度尼西亚|--|11h|1 K001-260618
+  - 🇲🇽墨西哥|--|11h|4 K001-260618
+  - 🇲🇽墨西哥|--|11h|5 K001-260618
+  - ❓其他|--|11h|31 K001-260618
+  - 🇹🇭泰国|--|17h|9 K001-260618
+  - 🇲🇽墨西哥|--|11h|6 B007-260618
+  - 🇯🇵日本|--|11h|39 K001-260618
+  - 🇯🇵日本|--|11h|40 K001-260618
+  - 🇲🇽墨西哥|--|11h|7 K001-260618
+  - 🇲🇽墨西哥|--|11h|8 K001-260618
+  - 🇹🇭泰国|--|11h|12 K001-260618
+  - 🇹🇭泰国|--|11h|13 K001-260618
+  - 🇹🇭泰国|--|11h|17 R002-260618
+  - 🇺🇸美国|--|11h|287 R002-260618
+  - 🇹🇭泰国|--|11h|18 R002-260618
+  - 🇮🇩印度尼西亚|--|11h|3 R002-260618
+  - 🇯🇵日本|--|11h|50 R002-260618
+  - ❓其他|--|11h|1 R002-260618
+  - 🇺🇸美国|--|11h|4 P002-260618
+  - 🇳🇱荷兰|--|11h|6 R002-260618
+  - 🇬🇷希腊|--|11h|1 P002-260618
+  - 🇳🇱荷兰|--|11h|9 K001-260618
+  - 🇮🇪爱尔兰|--|11h|1 R002-260618
+  - 🇺🇸美国|--|11h|13 R002-260618
+  - 🇺🇸美国|--|11h|39 R002-260618
+  - 🇷🇴罗马尼亚|--|11h|7 R002-260618
+  - 🇨🇦加拿大|--|11h|5 R002-260618
+  - 🇺🇸美国|--|11h|43 R002-260618
+  - ❓其他|--|11h|11 R002-260618
+  - 🇷🇴罗马尼亚|--|11h|10 Z001-260618
+  - 🇭🇺匈牙利|--|11h|1 R002-260618
+  - 🇷🇴罗马尼亚|--|11h|13 R002-260618
+  - 🇨🇦加拿大|--|11h|11 R002-260618
+  - 🇺🇸美国|--|11h|107 R002-260618
+  - ❓其他|--|11h|26 R002-260618
+  - 🇳🇱荷兰|--|11h|73 R002-260618
+  - 🇺🇸美国|--|11h|122 R002-260618
+  - 🇫🇷法国|--|11h|24 R002-260618
+  - 🇳🇱荷兰|--|11h|97 P002-260618
+  - ❓其他|--|11h|35 R002-260618
+  - 🇺🇸美国|--|11h|275 R002-260618
+  - 🇨🇿捷克|--|11h|5 R002-260618
+  - 🇺🇸美国|--|11h|277 R002-260618
+  - 🇺🇸美国|--|11h|278 R002-260618
+  - 🇳🇱荷兰|--|11h|147 R002-260618
+  - 🇺🇸美国|--|11h|280 R002-260618
+  - 🇷🇴罗马尼亚|--|11h|31 R002-260618
+  - 🇸🇬新加坡|--|11h|49 R002-260618
+  - 🇷🇴罗马尼亚|--|11h|32 R002-260618
+  - ❓其他|--|11h|54 R002-260618
+  - ❓其他|--|11h|55 R002-260618
+  - 🇺🇸美国|--|11h|281 R002-260618
+  - 🇺🇸美国|--|11h|282 R002-260618
+  - 🇷🇴罗马尼亚|--|11h|33 R002-260618
+  - 🇸🇬新加坡|--|11h|50 R002-260618
+  - 🇺🇸美国|--|11h|297 R002-260618
+  - 🇭🇰香港|--|15h|zhuhai.uk
+  - 🇺🇸美国|--|15h|41 R002-260618
+  - ❓其他|--|11h|12 R002-260618
+  - ❓其他|--|15h|25 R002-260618
+  - 🇹🇼台湾|--|11h|32 R002-260618
+  - 🇩🇪德国|--|9h|14 A004-260618
+  - 🇵🇭菲律宾|--|11h|1 R002-260618
+  - 🇻🇳越南|--|11h|4 K001-260618
+  - 🇹🇭泰国|--|5h|22 K001-260618
+  - 🇹🇭泰国|--|5h|23 K001-260618
+  - 🇹🇭泰国|--|5h|25 K001-260618
+  - 🇵🇭菲律宾|--|5h|zhuhai.uk
+  - 🇷🇴罗马尼亚|--|11h|6 R002-260618
+  - 🇺🇸美国|--|11h|40 R002-260618
+  - 🇧🇬保加利亚|--|5h|5 R002-260618
+  - 🇸🇬新加坡|--|5h|9 R002-260618
+  - 🇷🇴罗马尼亚|--|11h|15 R002-260618
+  - 🇷🇴罗马尼亚|--|5h|16 R002-260618
+  - 🇳🇱荷兰|--|11h|78
+  - 🇷🇴罗马尼亚|--|5h|22 R002-260618
+  - 🇺🇸美国|--|5h|121 R002-260618
+  - 🇵🇱波兰|--|11h|10 P002-260618
+  - 🇷🇴罗马尼亚|--|11h|29 R002-260618
+  - 🇯🇵日本|--|11h|49 R002-260618
+  - 🇺🇸美国|--|5h|zhuhai.uk 03
+  - 🇩🇰丹麦|--|5h|zhuhai.uk
+  - 🇺🇸美国|--|5h|zhuhai.uk 04
+  - 🇺🇸美国|--|5h|zhuhai.uk 05
+  - 🇮🇹意大利|--|5h|zhuhai.uk
+  - 🇩🇪德国|--|5h|zhuhai.uk
+  - 🇱🇻拉脱维亚|--|5h|zhuhai.uk
+  - 🇺🇸美国|--|5h|zhuhai.uk 08
+  - 🇺🇸美国|--|5h|zhuhai.uk 10
+  - 🇺🇸美国|--|5h|zhuhai.uk 12
+  - 🇺🇸美国|--|5h|463
+  - 🇹🇭泰国|--|5h|24 K001-260618
+  - 🇹🇼台湾|--|3h|36 R002-260618
+  - ❓其他|--|3h|http-84.17.47.149
+  - ❓其他|--|3h|http-149.36.50.1
+  - 🇮🇹意大利|--|2h|24 K001-260618
+  - 🇹🇭泰国|--|2h|27 K001-260618
+  - 🇺🇸美国|--|2h|73 R002-260618
+  - 🇹🇼台湾|--|2h|40 R002-260618
+  - ❓其他|--|2h|83 R002-260618
+  - 🇯🇵日本|--|15h|zhuhai.uk 02
+  - 🇯🇵日本|--|15h|zhuhai.uk
+  - 🇺🇸美国|--|11h|251 B007-260618
+  - 🇻🇳越南|--|11h|3 K001-260618
 - name: ♻️ 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2429,56 +2389,56 @@ proxy-groups:
   proxies:
   - 🇺🇸美国|--|2d|285 R002-260618
   - 🇺🇸美国|--|2d|14 F003-260618
-  - 🇺🇸美国|--|2d|142 R002-260618
+  - 🇺🇸美国|--|2d|21
   - 🇺🇸美国|--|2d|zhuhai.uk 12
   - 🇺🇸美国|--|2d|zhuhai.uk 07
   - 🇺🇸美国|--|2d|283 R002-260618
   - 🇺🇸美国|--|2d|279 R002-260618
-  - 🇺🇸美国|--|17h|zhuhai.uk 17
-  - 🇺🇸美国|--|17h|018
-  - 🇺🇸美国|--|15h|zhuhai.uk 03
-  - 🇺🇸美国|--|17h|zhuhai.uk 06
-  - 🇺🇸美国|--|17h|zhuhai.uk 08
-  - 🇺🇸美国|--|15h|zhuhai.uk 21
-  - 🇺🇸美国|--|23h|292 R002-260618
-  - 🇺🇸美国|--|13h|speednode 0027
-  - 🇺🇸美国|--|13h|83 R002-260618
-  - 🇺🇸美国|--|13h|zhuhai.uk 02
-  - 🇺🇸美国|--|13h|zhuhai.uk 04
-  - 🇺🇸美国|--|13h|zhuhai.uk 09
-  - 🇺🇸美国|--|13h|zhuhai.uk 10
-  - 🇺🇸美国|--|13h|zhuhai.uk 11
-  - 🇺🇸美国|--|13h|zhuhai.uk 14
-  - 🇺🇸美国|--|13h|zhuhai.uk 15
-  - 🇺🇸美国|--|13h|zhuhai.uk
-  - 🇺🇸美国|--|13h|23
-  - 🇺🇸美国|--|15h|31 K001-260618
-  - 🇺🇸美国|--|9h|287 R002-260618
-  - 🇺🇸美国|--|9h|4 P002-260618
-  - 🇺🇸美国|--|9h|13 R002-260618
-  - 🇺🇸美国|--|9h|39 R002-260618
-  - 🇺🇸美国|--|9h|43 R002-260618
-  - 🇺🇸美国|--|9h|107 R002-260618
-  - 🇺🇸美国|--|9h|122 R002-260618
-  - 🇺🇸美国|--|9h|275 R002-260618
-  - 🇺🇸美国|--|9h|277 R002-260618
-  - 🇺🇸美国|--|9h|278 R002-260618
-  - 🇺🇸美国|--|9h|280 R002-260618
-  - 🇺🇸美国|--|9h|281 R002-260618
-  - 🇺🇸美国|--|9h|282 R002-260618
-  - 🇺🇸美国|--|9h|297 R002-260618
-  - 🇺🇸美国|--|13h|41 R002-260618
-  - 🇺🇸美国|--|9h|40 R002-260618
-  - 🇺🇸美国|--|3h|121 R002-260618
-  - 🇺🇸美国|--|3h|zhuhai.uk 03
-  - 🇺🇸美国|--|3h|zhuhai.uk 04
-  - 🇺🇸美国|--|3h|zhuhai.uk 05
-  - 🇺🇸美国|--|3h|zhuhai.uk 08
-  - 🇺🇸美国|--|3h|zhuhai.uk 10
-  - 🇺🇸美国|--|3h|zhuhai.uk 12
-  - 🇺🇸美国|--|3h|13
-  - 🇺🇸美国|--|<1h|73 R002-260618
-  - 🇺🇸美国|--|9h|251 B007-260618
+  - 🇺🇸美国|--|19h|zhuhai.uk 17
+  - 🇺🇸美国|--|19h|018
+  - 🇺🇸美国|--|17h|zhuhai.uk 03
+  - 🇺🇸美国|--|19h|zhuhai.uk 06
+  - 🇺🇸美国|--|19h|zhuhai.uk 08
+  - 🇺🇸美国|--|17h|zhuhai.uk 21
+  - 🇺🇸美国|--|1d|292 R002-260618
+  - 🇺🇸美国|--|15h|speednode 0027
+  - 🇺🇸美国|--|15h|83 R002-260618
+  - 🇺🇸美国|--|15h|zhuhai.uk 02
+  - 🇺🇸美国|--|15h|zhuhai.uk 04
+  - 🇺🇸美国|--|15h|zhuhai.uk 09
+  - 🇺🇸美国|--|15h|zhuhai.uk 10
+  - 🇺🇸美国|--|15h|zhuhai.uk 11
+  - 🇺🇸美国|--|15h|zhuhai.uk 14
+  - 🇺🇸美国|--|15h|zhuhai.uk 15
+  - 🇺🇸美国|--|15h|zhuhai.uk
+  - 🇺🇸美国|--|15h|23
+  - 🇺🇸美国|--|17h|31 K001-260618
+  - 🇺🇸美国|--|11h|287 R002-260618
+  - 🇺🇸美国|--|11h|4 P002-260618
+  - 🇺🇸美国|--|11h|13 R002-260618
+  - 🇺🇸美国|--|11h|39 R002-260618
+  - 🇺🇸美国|--|11h|43 R002-260618
+  - 🇺🇸美国|--|11h|107 R002-260618
+  - 🇺🇸美国|--|11h|122 R002-260618
+  - 🇺🇸美国|--|11h|275 R002-260618
+  - 🇺🇸美国|--|11h|277 R002-260618
+  - 🇺🇸美国|--|11h|278 R002-260618
+  - 🇺🇸美国|--|11h|280 R002-260618
+  - 🇺🇸美国|--|11h|281 R002-260618
+  - 🇺🇸美国|--|11h|282 R002-260618
+  - 🇺🇸美国|--|11h|297 R002-260618
+  - 🇺🇸美国|--|15h|41 R002-260618
+  - 🇺🇸美国|--|11h|40 R002-260618
+  - 🇺🇸美国|--|5h|121 R002-260618
+  - 🇺🇸美国|--|5h|zhuhai.uk 03
+  - 🇺🇸美国|--|5h|zhuhai.uk 04
+  - 🇺🇸美国|--|5h|zhuhai.uk 05
+  - 🇺🇸美国|--|5h|zhuhai.uk 08
+  - 🇺🇸美国|--|5h|zhuhai.uk 10
+  - 🇺🇸美国|--|5h|zhuhai.uk 12
+  - 🇺🇸美国|--|5h|463
+  - 🇺🇸美国|--|2h|73 R002-260618
+  - 🇺🇸美国|--|11h|251 B007-260618
 - name: 🌐 荷兰
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2498,19 +2458,19 @@ proxy-groups:
   - 🇳🇱荷兰|--|2d|145 R002-260618
   - 🇳🇱荷兰|--|2d|146 R002-260618
   - 🇳🇱荷兰|--|1d|67 A004-260618
-  - 🇳🇱荷兰|--|23h|16 R002-260618
-  - 🇳🇱荷兰|--|23h|34 R002-260618
-  - 🇳🇱荷兰|--|23h|81 R002-260618
-  - 🇳🇱荷兰|--|17h|zhuhai.uk
-  - 🇳🇱荷兰|--|15h|10 R002-260618
-  - 🇳🇱荷兰|--|15h|94 R002-260618
-  - 🇳🇱荷兰|--|13h|speednode 0014
-  - 🇳🇱荷兰|--|9h|6 R002-260618
-  - 🇳🇱荷兰|--|9h|9 K001-260618
-  - 🇳🇱荷兰|--|9h|73 R002-260618
-  - 🇳🇱荷兰|--|9h|97 P002-260618
-  - 🇳🇱荷兰|--|9h|147 R002-260618
-  - 🇳🇱荷兰|--|9h|78
+  - 🇳🇱荷兰|--|1d|16 R002-260618
+  - 🇳🇱荷兰|--|1d|34 R002-260618
+  - 🇳🇱荷兰|--|1d|81 R002-260618
+  - 🇳🇱荷兰|--|19h|zhuhai.uk
+  - 🇳🇱荷兰|--|17h|10 R002-260618
+  - 🇳🇱荷兰|--|17h|94 R002-260618
+  - 🇳🇱荷兰|--|15h|speednode 0014
+  - 🇳🇱荷兰|--|11h|6 R002-260618
+  - 🇳🇱荷兰|--|11h|9 K001-260618
+  - 🇳🇱荷兰|--|11h|73 R002-260618
+  - 🇳🇱荷兰|--|11h|97 P002-260618
+  - 🇳🇱荷兰|--|11h|147 R002-260618
+  - 🇳🇱荷兰|--|11h|78
 - name: 🌐 泰国
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2520,25 +2480,25 @@ proxy-groups:
   lazy: true
   proxies:
   - 🇹🇭泰国|--|2d|5 M003-260806
-  - 🇹🇭泰国|--|17h|zhuhai.uk
-  - 🇹🇭泰国|--|23h|4 A004-260618
-  - 🇹🇭泰国|--|23h|6 A004-260618
-  - 🇹🇭泰国|--|15h|8 B007-260618
-  - 🇹🇭泰国|--|15h|10 K001-260618
-  - 🇹🇭泰国|--|15h|11 K001-260618
-  - 🇹🇭泰国|--|15h|7 A004-260618
-  - 🇹🇭泰国|--|9h|1 K001-260618
-  - 🇹🇭泰国|--|9h|2 K001-260618
-  - 🇹🇭泰国|--|15h|9 K001-260618
-  - 🇹🇭泰国|--|9h|12 K001-260618
-  - 🇹🇭泰国|--|9h|13 K001-260618
-  - 🇹🇭泰国|--|9h|17 R002-260618
-  - 🇹🇭泰国|--|9h|18 R002-260618
-  - 🇹🇭泰国|--|3h|22 K001-260618
-  - 🇹🇭泰国|--|3h|23 K001-260618
-  - 🇹🇭泰国|--|3h|25 K001-260618
-  - 🇹🇭泰国|--|3h|24 K001-260618
-  - 🇹🇭泰国|--|<1h|27 K001-260618
+  - 🇹🇭泰国|--|19h|zhuhai.uk
+  - 🇹🇭泰国|--|1d|4 A004-260618
+  - 🇹🇭泰国|--|1d|6 A004-260618
+  - 🇹🇭泰国|--|17h|8 B007-260618
+  - 🇹🇭泰国|--|17h|10 K001-260618
+  - 🇹🇭泰国|--|17h|11 K001-260618
+  - 🇹🇭泰国|--|17h|7 A004-260618
+  - 🇹🇭泰国|--|11h|1 K001-260618
+  - 🇹🇭泰国|--|11h|2 K001-260618
+  - 🇹🇭泰国|--|17h|9 K001-260618
+  - 🇹🇭泰国|--|11h|12 K001-260618
+  - 🇹🇭泰国|--|11h|13 K001-260618
+  - 🇹🇭泰国|--|11h|17 R002-260618
+  - 🇹🇭泰国|--|11h|18 R002-260618
+  - 🇹🇭泰国|--|5h|22 K001-260618
+  - 🇹🇭泰国|--|5h|23 K001-260618
+  - 🇹🇭泰国|--|5h|25 K001-260618
+  - 🇹🇭泰国|--|5h|24 K001-260618
+  - 🇹🇭泰国|--|2h|27 K001-260618
 - name: 🌐 罗马尼亚
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2548,20 +2508,20 @@ proxy-groups:
   lazy: true
   proxies:
   - 🇷🇴罗马尼亚|--|8d|speednode 0024
-  - 🇷🇴罗马尼亚|--|23h|17 R002-260618
-  - 🇷🇴罗马尼亚|--|23h|25 R002-260618
-  - 🇷🇴罗马尼亚|--|15h|3 R002-260618
-  - 🇷🇴罗马尼亚|--|9h|7 R002-260618
-  - 🇷🇴罗马尼亚|--|9h|10 Z001-260618
-  - 🇷🇴罗马尼亚|--|9h|13 R002-260618
-  - 🇷🇴罗马尼亚|--|9h|31 R002-260618
-  - 🇷🇴罗马尼亚|--|9h|32 R002-260618
-  - 🇷🇴罗马尼亚|--|9h|33 R002-260618
-  - 🇷🇴罗马尼亚|--|9h|6 R002-260618
-  - 🇷🇴罗马尼亚|--|9h|15 R002-260618
-  - 🇷🇴罗马尼亚|--|3h|16 R002-260618
-  - 🇷🇴罗马尼亚|--|3h|22 R002-260618
-  - 🇷🇴罗马尼亚|--|9h|29 R002-260618
+  - 🇷🇴罗马尼亚|--|1d|17 R002-260618
+  - 🇷🇴罗马尼亚|--|1d|25 R002-260618
+  - 🇷🇴罗马尼亚|--|17h|3 R002-260618
+  - 🇷🇴罗马尼亚|--|11h|7 R002-260618
+  - 🇷🇴罗马尼亚|--|11h|10 Z001-260618
+  - 🇷🇴罗马尼亚|--|11h|13 R002-260618
+  - 🇷🇴罗马尼亚|--|11h|31 R002-260618
+  - 🇷🇴罗马尼亚|--|11h|32 R002-260618
+  - 🇷🇴罗马尼亚|--|11h|33 R002-260618
+  - 🇷🇴罗马尼亚|--|11h|6 R002-260618
+  - 🇷🇴罗马尼亚|--|11h|15 R002-260618
+  - 🇷🇴罗马尼亚|--|5h|16 R002-260618
+  - 🇷🇴罗马尼亚|--|5h|22 R002-260618
+  - 🇷🇴罗马尼亚|--|11h|29 R002-260618
 - name: 🌐 意大利
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2580,8 +2540,8 @@ proxy-groups:
   - '🇮🇹意大利|--|2d|ss-IT-1619... #2'
   - 🇮🇹意大利|--|2d|3
   - 🇮🇹意大利|--|2d|7
-  - 🇮🇹意大利|--|3h|zhuhai.uk
-  - 🇮🇹意大利|--|<1h|24 K001-260618
+  - 🇮🇹意大利|--|5h|zhuhai.uk
+  - 🇮🇹意大利|--|2h|24 K001-260618
 - name: 🌐 墨西哥
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2590,14 +2550,14 @@ proxy-groups:
   timeout: 8000
   lazy: true
   proxies:
-  - 🇲🇽墨西哥|--|9h|1 K001-260618
-  - 🇲🇽墨西哥|--|9h|2 R002-260618
-  - 🇲🇽墨西哥|--|9h|3 K001-260618
-  - 🇲🇽墨西哥|--|9h|4 K001-260618
-  - 🇲🇽墨西哥|--|9h|5 K001-260618
-  - 🇲🇽墨西哥|--|9h|6 B007-260618
-  - 🇲🇽墨西哥|--|9h|7 K001-260618
-  - 🇲🇽墨西哥|--|9h|8 K001-260618
+  - 🇲🇽墨西哥|--|11h|1 K001-260618
+  - 🇲🇽墨西哥|--|11h|2 R002-260618
+  - 🇲🇽墨西哥|--|11h|3 K001-260618
+  - 🇲🇽墨西哥|--|11h|4 K001-260618
+  - 🇲🇽墨西哥|--|11h|5 K001-260618
+  - 🇲🇽墨西哥|--|11h|6 B007-260618
+  - 🇲🇽墨西哥|--|11h|7 K001-260618
+  - 🇲🇽墨西哥|--|11h|8 K001-260618
 - name: 🌐 其他
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -2608,93 +2568,90 @@ proxy-groups:
   proxies:
   - ❓其他|--|2d|NE 37
   - ❓其他|--|1d|vless-2112669035
-  - ❓其他|--|1d|vless-2123048673
-  - ❓其他|--|23h|32 M003-260806
-  - ❓其他|--|9h|31 K001-260618
-  - ❓其他|--|9h|1 R002-260618
-  - ❓其他|--|9h|11 R002-260618
-  - ❓其他|--|9h|26 R002-260618
-  - ❓其他|--|9h|35 R002-260618
-  - ❓其他|--|9h|54 R002-260618
-  - ❓其他|--|9h|55 R002-260618
-  - ❓其他|--|9h|12 R002-260618
-  - ❓其他|--|13h|25 R002-260618
-  - ❓其他|--|<1h|83 R002-260618
-  - ❓其他|--|1h|http-84.17.47.149
-  - ❓其他|--|1h|http-149.36.50.1
+  - ❓其他|--|1d|32 M003-260806
+  - ❓其他|--|11h|31 K001-260618
+  - ❓其他|--|11h|1 R002-260618
+  - ❓其他|--|11h|11 R002-260618
+  - ❓其他|--|11h|26 R002-260618
+  - ❓其他|--|11h|35 R002-260618
+  - ❓其他|--|11h|54 R002-260618
+  - ❓其他|--|11h|55 R002-260618
+  - ❓其他|--|11h|12 R002-260618
+  - ❓其他|--|15h|25 R002-260618
+  - ❓其他|--|3h|http-84.17.47.149
+  - ❓其他|--|3h|http-149.36.50.1
+  - ❓其他|--|2h|83 R002-260618
   - 🇩🇰丹麦|--|24d|speednode 0004
   - 🇩🇰丹麦|--|24d|speednode 0006
   - 🇩🇰丹麦|--|17d|speednode 0005
-  - 🇩🇰丹麦|--|3h|zhuhai.uk
+  - 🇩🇰丹麦|--|5h|zhuhai.uk
   - 🇫🇷法国|--|17d|speednode 0007
   - 🇫🇷法国|--|2d|38 R002-260618
-  - 🇫🇷法国|--|9h|24 R002-260618
+  - 🇫🇷法国|--|11h|24 R002-260618
   - 🇩🇪德国|--|2d|47 R002-260618
   - 🇩🇪德国|--|2d|103 R002-260618
-  - 🇩🇪德国|--|17h|zhuhai.uk
-  - 🇩🇪德国|--|13h|2
-  - 🇩🇪德国|--|13h|speednode 0003
-  - 🇩🇪德国|--|7h|14 A004-260618
-  - 🇩🇪德国|--|3h|zhuhai.uk
+  - 🇩🇪德国|--|19h|zhuhai.uk
+  - 🇩🇪德国|--|15h|2
+  - 🇩🇪德国|--|15h|speednode 0003
+  - 🇩🇪德国|--|9h|14 A004-260618
+  - 🇩🇪德国|--|5h|zhuhai.uk
   - 🇵🇱波兰|--|2d|15 R002-260618
-  - 🇵🇱波兰|--|9h|10 P002-260618
+  - 🇵🇱波兰|--|11h|10 P002-260618
   - 🇭🇰香港|--|2d|00e007
   - 🇭🇰香港|--|2d|102 K001-260618
   - 🇭🇰香港|--|1d|ProxyPool HKG
-  - 🇭🇰香港|--|13h|zhuhai.uk 02
-  - 🇭🇰香港|--|21h|2 @ripaojiedian
-  - 🇭🇰香港|--|11h|zhuhai.uk
+  - 🇭🇰香港|--|15h|zhuhai.uk 02
+  - 🇭🇰香港|--|23h|2 @ripaojiedian
   - 🇭🇰香港|--|13h|zhuhai.uk
+  - 🇭🇰香港|--|15h|zhuhai.uk
   - 🇪🇪爱沙尼亚|--|2d|072430
   - 🇪🇪爱沙尼亚|--|1d|1 A001-260618
-  - 🇪🇪爱沙尼亚|--|1d|25 M003-260806
+  - 🇪🇪爱沙尼亚|--|1d|c9e2ae
   - 🇸🇬新加坡|--|2d|54 R002-260618
-  - 🇸🇬新加坡|--|17h|zhuhai.uk 02
-  - 🇸🇬新加坡|--|17h|zhuhai.uk
-  - 🇸🇬新加坡|--|9h|8 K001-260618
-  - 🇸🇬新加坡|--|9h|49 R002-260618
-  - 🇸🇬新加坡|--|9h|50 R002-260618
-  - 🇸🇬新加坡|--|3h|9 R002-260618
+  - 🇸🇬新加坡|--|19h|zhuhai.uk 02
+  - 🇸🇬新加坡|--|19h|zhuhai.uk
+  - 🇸🇬新加坡|--|11h|8 K001-260618
+  - 🇸🇬新加坡|--|11h|49 R002-260618
+  - 🇸🇬新加坡|--|11h|50 R002-260618
+  - 🇸🇬新加坡|--|5h|9 R002-260618
   - 🇰🇷韩国|--|2d|zhuhai.uk
   - 🇪🇸西班牙|--|1d|004
   - 🇱🇹立陶宛|--|1d|df0013
   - 🇱🇹立陶宛|--|1d|10 M003-260806
-  - 🇱🇹立陶宛|--|1d|2
-  - 🇮🇩印度尼西亚|--|23h|2 K001-260618
-  - 🇮🇩印度尼西亚|--|9h|1 K001-260618
-  - 🇮🇩印度尼西亚|--|9h|3 R002-260618
-  - 🇻🇳越南|--|17h|zhuhai.uk
-  - 🇻🇳越南|--|9h|4 K001-260618
-  - 🇻🇳越南|--|9h|3 K001-260618
-  - 🇬🇧英国|--|13h|speednode 0008
-  - 🇨🇭瑞士|--|13h|2 K001-260618
-  - 🇧🇦波黑|--|13h|1 P002-260618
-  - 🇧🇪比利时|--|13h|speednode 0001
-  - 🇬🇷希腊|--|13h|2 R002-260618
-  - 🇬🇷希腊|--|9h|1 P002-260618
-  - 🇧🇷巴西|--|13h|speednode 0002
-  - 🇮🇪爱尔兰|--|13h|speednode 0009
-  - 🇮🇪爱尔兰|--|13h|speednode 0010
-  - 🇮🇪爱尔兰|--|9h|1 R002-260618
-  - 🇹🇼台湾|--|13h|TWN 2
-  - 🇹🇼台湾|--|9h|32 R002-260618
-  - 🇹🇼台湾|--|3h|TWN
-  - 🇹🇼台湾|--|1h|36 R002-260618
-  - 🇹🇼台湾|--|<1h|40 R002-260618
-  - 🇯🇵日本|--|9h|39 K001-260618
-  - 🇯🇵日本|--|9h|40 K001-260618
-  - 🇯🇵日本|--|9h|50 R002-260618
-  - 🇯🇵日本|--|9h|49 R002-260618
-  - 🇯🇵日本|--|13h|zhuhai.uk 02
-  - 🇯🇵日本|--|13h|zhuhai.uk
-  - 🇨🇦加拿大|--|9h|5 R002-260618
-  - 🇨🇦加拿大|--|9h|11 R002-260618
-  - 🇭🇺匈牙利|--|9h|1 R002-260618
-  - 🇨🇿捷克|--|9h|5 R002-260618
-  - 🇵🇭菲律宾|--|9h|1 R002-260618
-  - 🇵🇭菲律宾|--|3h|zhuhai.uk
-  - 🇧🇬保加利亚|--|3h|5 R002-260618
-  - 🇱🇻拉脱维亚|--|3h|zhuhai.uk
+  - 🇱🇹立陶宛|--|1d|e6ae5d
+  - 🇮🇩印度尼西亚|--|1d|2 K001-260618
+  - 🇮🇩印度尼西亚|--|11h|1 K001-260618
+  - 🇮🇩印度尼西亚|--|11h|3 R002-260618
+  - 🇻🇳越南|--|19h|zhuhai.uk
+  - 🇻🇳越南|--|11h|4 K001-260618
+  - 🇻🇳越南|--|11h|3 K001-260618
+  - 🇬🇧英国|--|15h|speednode 0008
+  - 🇨🇭瑞士|--|15h|2 K001-260618
+  - 🇧🇦波黑|--|15h|1 P002-260618
+  - 🇧🇪比利时|--|15h|speednode 0001
+  - 🇬🇷希腊|--|15h|2 R002-260618
+  - 🇬🇷希腊|--|11h|1 P002-260618
+  - 🇧🇷巴西|--|15h|speednode 0002
+  - 🇮🇪爱尔兰|--|15h|speednode 0009
+  - 🇮🇪爱尔兰|--|15h|speednode 0010
+  - 🇮🇪爱尔兰|--|11h|1 R002-260618
+  - 🇯🇵日本|--|11h|39 K001-260618
+  - 🇯🇵日本|--|11h|40 K001-260618
+  - 🇯🇵日本|--|11h|50 R002-260618
+  - 🇯🇵日本|--|11h|49 R002-260618
+  - 🇯🇵日本|--|15h|zhuhai.uk 02
+  - 🇯🇵日本|--|15h|zhuhai.uk
+  - 🇨🇦加拿大|--|11h|5 R002-260618
+  - 🇨🇦加拿大|--|11h|11 R002-260618
+  - 🇭🇺匈牙利|--|11h|1 R002-260618
+  - 🇨🇿捷克|--|11h|5 R002-260618
+  - 🇹🇼台湾|--|11h|32 R002-260618
+  - 🇹🇼台湾|--|3h|36 R002-260618
+  - 🇹🇼台湾|--|2h|40 R002-260618
+  - 🇵🇭菲律宾|--|11h|1 R002-260618
+  - 🇵🇭菲律宾|--|5h|zhuhai.uk
+  - 🇧🇬保加利亚|--|5h|5 R002-260618
+  - 🇱🇻拉脱维亚|--|5h|zhuhai.uk
 rules:
 - IP-CIDR,127.0.0.0/8,DIRECT,no-resolve
 - IP-CIDR,10.0.0.0/8,DIRECT,no-resolve
